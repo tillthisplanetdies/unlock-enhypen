@@ -66,6 +66,203 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 @keyframes paperLeafForward{0%{transform:rotateY(0);filter:brightness(1)}45%{filter:brightness(.88)}100%{transform:rotateY(-180deg);filter:brightness(1)}}
 @keyframes paperLeafBackward{0%{transform:rotateY(0);filter:brightness(1)}45%{filter:brightness(.88)}100%{transform:rotateY(180deg);filter:brightness(1)}}
 @media(max-width:600px){.header-sound-btn{padding:7px 8px;font-size:11px}.header-sound-btn span{display:none}.header-actions{gap:6px}.page-turn-leaf{width:100%}.page-turn-leaf .paper-page:nth-child(2){display:block}.shelf-year-divider{padding-top:10px}}
+
+/* Gothic editorial atmosphere */
+:root{
+ --bg:#08070b;--panel:#151017;--panel2:#20141d;--panel3:#2b1924;
+ --red:#651729;--red2:#b84b5b;--gold:#b9a27d;--gold2:#e2d1b2;
+ --white:#f5f0e8;--muted:#b7acb2;--dim:#776d76;
+ --line:rgba(190,159,132,.24);--shadow:0 28px 76px rgba(0,0,0,.62);--radius:17px
+}
+body{background:#08070b;color:#f5f0e8}
+body:before{background:radial-gradient(ellipse at 86% 0%,rgba(105,19,39,.25),transparent 34%),radial-gradient(ellipse at 10% 40%,rgba(75,39,52,.13),transparent 36%),linear-gradient(180deg,#08070b,#110b12 58%,#08070b)}
+.header{background:rgba(9,7,11,.91);border-bottom-color:rgba(183,143,119,.22)}
+.brand-mark{border-color:#b9a27d;color:#d7c29f;box-shadow:0 0 22px rgba(118,42,58,.16)}
+.nav-link.active:after{background:linear-gradient(90deg,#7c192d,#d0b895)}
+.btn{border-color:rgba(190,159,132,.34);background:rgba(22,14,21,.58);color:#f1e9df}
+.btn:hover{border-color:#cfb894;background:rgba(89,22,42,.28)}
+.btn.primary{border-color:#9c5360;background:linear-gradient(135deg,#681527,#390d1b);box-shadow:0 9px 26px rgba(87,14,35,.32)}
+.btn.gold{background:linear-gradient(135deg,#d7c6a7,#a78c69);color:#180f15;border-color:#e2cfad}
+.page-heading h1{color:#f1e9df;text-shadow:0 2px 26px rgba(82,18,39,.22)}
+.section-kicker{color:#bd6974}
+.panel,.info-tile,.metric{background:linear-gradient(145deg,rgba(35,22,32,.94),rgba(16,12,19,.98));border-color:rgba(190,159,132,.24)}
+.tag{border-color:rgba(190,159,132,.38);color:#dfccb0;background:rgba(58,24,35,.22)}
+.prologue-hero{
+ min-height:430px;padding:clamp(28px,5vw,68px);
+ border:1px solid rgba(200,178,151,.48);border-radius:23px;
+ background:
+  linear-gradient(90deg,rgba(7,6,10,.82) 0%,rgba(7,6,10,.66) 43%,rgba(7,6,10,.18) 78%,rgba(7,6,10,.08) 100%),
+  url("assets/vampire-archive-hero.svg") center center/cover no-repeat,
+  linear-gradient(115deg,#100d13,#1e0d17 70%,#09070b);
+ box-shadow:0 26px 70px rgba(0,0,0,.46),inset 0 0 0 1px rgba(235,215,184,.07)
+}
+.prologue-hero:before{display:none}
+.hero-copy{max-width:690px}
+.hero-copy h1{font-size:clamp(48px,7.2vw,88px);line-height:.9;letter-spacing:-.05em;color:#f6f0e7;text-shadow:0 2px 28px rgba(0,0,0,.52);margin:18px 0 18px}
+.hero-copy h1 span{display:block;color:#c9b89a;font-weight:500;letter-spacing:.015em;margin-top:5px}
+.hero-copy p{max-width:640px;color:#e0d8d7;font-size:14px;line-height:2.05;word-break:keep-all;overflow-wrap:normal;text-wrap:pretty;margin-top:19px}
+.nowrap{white-space:nowrap}
+.hero-copy .eyebrow{color:#d5c6ad;letter-spacing:.25em}
+.hero-copy .tag{border-color:rgba(202,179,143,.5);background:rgba(12,8,13,.38);color:#eadbc1}
+.hero-actions{gap:12px;margin-top:27px}
+.hero-symbol{display:none}
+.section-title{border-bottom:1px solid rgba(190,159,132,.16);padding-bottom:13px}
+.section-title h2{color:#eadfcf}
+.info-tile{position:relative;overflow:hidden;border-radius:13px}
+.info-tile:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(#8c263a,#b79d77);opacity:.75}
+.info-tile b{color:#d7c4a7}
+.timeline-note{background:rgba(79,22,39,.20);border-left-color:#b79b77;color:#e0d3d2}
+.timeline-button{background:linear-gradient(110deg,rgba(39,21,32,.96),rgba(17,12,19,.98));border-color:rgba(190,159,132,.22)}
+.timeline-button:hover,.timeline-item.open .timeline-button{background:linear-gradient(110deg,#3a1d2b,#1a111a);border-color:rgba(203,175,135,.58)}
+.timeline-date,.timeline-chevron{color:#cfb48b}
+.character-note{background:rgba(89,23,43,.18);border-color:rgba(179,77,93,.34);color:#e1d1d1}
+.character-card{background:linear-gradient(145deg,#281822,#100d14);border-color:rgba(190,159,132,.24)}
+.character-card:hover{border-color:rgba(211,182,144,.64)}
+.character-info .member-tag,.character-more{color:#cfad80}
+.unlock-callout{background:linear-gradient(110deg,rgba(92,17,39,.35),rgba(18,12,19,.98) 58%);border-color:rgba(151,55,75,.44)}
+.shelf{
+ padding:23px 22px 26px;border:1px solid rgba(190,159,132,.28);border-radius:17px;
+ background:
+  radial-gradient(ellipse at 50% 0%,rgba(111,31,52,.18),transparent 55%),
+  linear-gradient(180deg,rgba(25,16,24,.98),rgba(10,8,13,.99));
+ box-shadow:0 22px 70px rgba(0,0,0,.42)
+}
+.shelf-label{padding:0 4px 19px;color:#ddc7a7;border-bottom:1px solid rgba(190,159,132,.2);margin-bottom:16px}
+.books-grid{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 25px;
+ align-items:start;padding:10px 4px 4px
+}
+.book-slot{
+ display:flex;flex-direction:column;align-items:center;min-width:0;gap:10px;
+ padding:14px 13px 17px;border:1px solid rgba(190,159,132,.13);border-radius:13px;
+ background:linear-gradient(150deg,rgba(42,24,35,.52),rgba(15,11,17,.72));
+ box-shadow:0 12px 26px rgba(0,0,0,.18);transition:transform .28s,border-color .28s,background .28s
+}
+.book-slot:hover{transform:translateY(-4px);border-color:rgba(195,164,124,.38);background:linear-gradient(150deg,rgba(53,27,42,.72),rgba(15,11,17,.84))}
+.book-state{font-size:8px;letter-spacing:.16em;color:#bca98f;text-align:center;min-height:12px}
+.book-object{
+ width:min(100%,260px);height:auto;aspect-ratio:.705;max-width:260px;
+ position:relative;isolation:isolate;border-radius:3px 7px 7px 3px;
+ border:1px solid rgba(205,177,137,.48);background:linear-gradient(145deg,#2b1a25,#100b12);
+ box-shadow:8px 12px 20px rgba(0,0,0,.58),inset 8px 0 8px rgba(0,0,0,.3),inset -3px 0 4px rgba(0,0,0,.18);
+ color:#f2e9dd;padding:18px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+ overflow:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s,filter .32s
+}
+.book-object:before{content:"";position:absolute;inset:7px;border:1px solid rgba(220,194,159,.27);pointer-events:none;z-index:3}
+.book-object:after{content:"";position:absolute;top:0;bottom:0;left:9px;width:2px;background:linear-gradient(90deg,rgba(225,204,166,.27),rgba(0,0,0,.14));z-index:3;pointer-events:none}
+.book-object.unlocked:hover{transform:translateY(-5px) rotateY(-2deg);filter:brightness(1.08);box-shadow:11px 18px 27px rgba(0,0,0,.66),0 0 20px rgba(115,30,53,.14)}
+.book-object.locked{filter:grayscale(.84) brightness(.6);cursor:pointer}
+.book-cover-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--cover-position,50% 20%);z-index:0}
+.cover-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,4,8,.23) 0%,rgba(5,4,8,.05) 35%,rgba(5,4,8,.58) 72%,rgba(5,4,8,.9) 100%)}
+.book-object .cover-top,.book-object .cover-kind,.book-object .cover-title,.book-object .cover-symbol,.book-object .cover-bottom{position:relative;z-index:2}
+.book-object .cover-top{font-size:8px;letter-spacing:.18em;color:#e6d2b5}
+.book-object .cover-kind{font-size:7px;letter-spacing:.12em;color:#e0ccb0;text-align:center}
+.book-object .cover-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(17px,1.7vw,25px);text-align:center;line-height:1.02;letter-spacing:.035em;text-shadow:0 2px 12px #000;max-width:100%;overflow-wrap:anywhere}
+.book-object .cover-symbol{font-size:48px;color:#e3cfb1;line-height:1;text-shadow:0 0 24px rgba(255,255,255,.15)}
+.book-object .cover-bottom{font-size:7px;letter-spacing:.15em;color:#e8d8bd;border-top:1px solid rgba(225,204,166,.35);padding-top:8px;width:100%;text-align:center}
+.book-object .lock-overlay{z-index:4;display:flex;flex-direction:column;gap:8px;background:rgba(6,5,9,.48)}
+.book-object .lock-overlay svg{width:44px;height:50px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.55));stroke:#e1d1b8;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.book-object .lock-overlay small{font-size:7px;letter-spacing:.2em;color:#efe3d2}
+.book-title-under{width:100%;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;color:#e1d5c5;text-align:center;line-height:1.5;min-height:48px}
+.book-title-under b{font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;letter-spacing:.025em;color:#f1e8dc;overflow-wrap:anywhere}
+.book-title-under .book-date{font-size:8px;letter-spacing:.14em;color:#c1a986}
+.book-title-under .book-type{font-size:7px;letter-spacing:.14em;color:#81727a}
+.shelf-ledge{display:none}
+.library-footer{border-top:1px solid rgba(190,159,132,.18);padding-top:18px}
+.reader-overlay{background:rgba(5,3,7,.96);backdrop-filter:blur(18px)}
+.reader-top{border-bottom-color:rgba(190,159,132,.28)}
+.reader-book-name{color:#d9c39f}
+.reader-meta{color:#b8a8ab}
+.page-spread{perspective:2200px;background:#100a11;border-color:rgba(195,163,126,.42);box-shadow:0 30px 90px rgba(0,0,0,.75)}
+.paper-page{background:linear-gradient(100deg,#e7decf 0%,#f6efe3 46%,#e8ddce 100%);color:#29222a}
+.paper-page h3{color:#5d1828}
+.paper-page .page-overline{color:#826750}
+.page-turn-leaf{
+ position:absolute;top:0;bottom:0;width:50%;z-index:9;transform-style:preserve-3d;
+ backface-visibility:visible;pointer-events:none;filter:drop-shadow(0 8px 8px rgba(0,0,0,.24))
+}
+.page-turn-leaf.turn-forward{right:0;transform-origin:left center;animation:paperLeafForward .92s cubic-bezier(.42,.03,.2,1) both}
+.page-turn-leaf.turn-backward{left:0;transform-origin:right center;animation:paperLeafBackward .92s cubic-bezier(.42,.03,.2,1) both}
+.page-turn-face{
+ position:absolute;inset:0;margin:0;min-height:100%;overflow:hidden;backface-visibility:hidden;
+ background:linear-gradient(92deg,#e8dfd1 0%,#f7f0e5 44%,#e3d8c8 100%);color:#29232a
+}
+.page-turn-face.leaf-front{box-shadow:inset -18px 0 24px rgba(42,29,25,.13),inset 0 0 0 1px rgba(101,74,55,.12)}
+.page-turn-face.leaf-back{
+ transform:rotateY(180deg);background:linear-gradient(88deg,#ded3c3 0%,#f0e8db 42%,#e7ddcf 100%);
+ box-shadow:inset 17px 0 24px rgba(42,29,25,.13),inset 0 0 0 1px rgba(101,74,55,.12)
+}
+.page-turn-leaf:after{content:"";position:absolute;top:0;bottom:0;right:0;width:10px;background:linear-gradient(90deg,rgba(80,61,49,.04),rgba(49,35,28,.24));opacity:.8;pointer-events:none}
+@keyframes paperLeafForward{
+ 0%{transform:rotateY(0deg);filter:brightness(1)}
+ 18%{filter:brightness(.94)}
+ 48%{filter:brightness(.82)}
+ 100%{transform:rotateY(-180deg);filter:brightness(1)}
+}
+@keyframes paperLeafBackward{
+ 0%{transform:rotateY(0deg);filter:brightness(1)}
+ 18%{filter:brightness(.94)}
+ 48%{filter:brightness(.82)}
+ 100%{transform:rotateY(180deg);filter:brightness(1)}
+}
+.reader-controls .btn{border-color:rgba(190,159,132,.32)}
+.notes-panel{background:linear-gradient(150deg,#21151e,#100c13);border-color:rgba(190,159,132,.27)}
+.notes-head{border-bottom-color:rgba(190,159,132,.2)}
+.note-item{background:#1e141c;border-color:rgba(190,159,132,.18)}
+.modal{background:linear-gradient(145deg,#2b1a26,#0f0b11);border-color:rgba(195,163,126,.4)}
+.cover-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:17px}
+.cover-option{background:linear-gradient(145deg,#241620,#100c12);border-color:rgba(190,159,132,.25);padding:9px 7px}
+.cover-option.selected{border-color:#d7ba8b;box-shadow:0 0 0 1px #d7ba8b,0 0 20px rgba(134,35,58,.2)}
+.cover-swatch{height:auto;aspect-ratio:.7;border-radius:5px;margin-bottom:8px;display:grid;place-items:center;font-size:25px;color:#e4d4b6;border:1px solid rgba(255,255,255,.17);overflow:hidden}
+.cover-swatch img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+.cover-option small{font-size:8px;color:#e4d7c6;letter-spacing:.1em}
+.cover-option .cover-source{display:block;margin-top:5px;color:#aa8e7a;font-size:7px;line-height:1.4;letter-spacing:.04em}
+@media(max-width:1100px){
+ .books-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}
+ .book-object{max-width:240px}
+}
+@media(max-width:820px){
+ .prologue-hero{min-height:410px}
+ .hero-copy{max-width:610px}
+ .books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
+ .book-object{max-width:250px}
+ .shelf{padding:20px 14px}
+}
+@media(max-width:600px){
+ .prologue-hero{min-height:470px;padding:26px 20px;background-position:64% center}
+ .hero-copy h1{font-size:clamp(45px,12vw,64px)}
+ .hero-copy p{font-size:12px;line-height:1.95}
+ .hero-actions{width:100%}
+ .hero-actions .btn{flex:1;min-width:0;padding:10px 12px}
+ .books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px;padding:6px 0}
+ .book-slot{padding:10px 8px 12px}
+ .book-object{width:100%;max-width:185px}
+ .book-object .cover-title{font-size:clamp(14px,4.2vw,20px)}
+ .book-object .cover-top{font-size:6px}
+ .book-object .cover-kind{font-size:6px}
+ .book-object .cover-bottom{font-size:6px}
+ .cover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cover-swatch{aspect-ratio:.72}
+ .reader-overlay{padding:13px}
+}
+@media(prefers-reduced-motion:reduce){
+ .book-slot,.book-object{transition:none}
+ .page-turn-leaf.turn-forward,.page-turn-leaf.turn-backward{animation-duration:.01ms}
+}
+
+
+.page-spread{position:relative;isolation:isolate;overflow:hidden;perspective:2200px;transform-style:preserve-3d}
+.paper-page{background:linear-gradient(100deg,#e5dac9 0%,#f7f0e3 46%,#e7ddce 100%)}
+.page-turn-leaf{perspective:2200px}
+.page-turn-face{backface-visibility:hidden;transform-style:preserve-3d}
+.page-turn-face.leaf-front:before{content:"";position:absolute;inset:12px;border:1px solid rgba(102,75,53,.15);pointer-events:none}
+.page-turn-face.leaf-front:after{content:"";position:absolute;top:0;bottom:0;right:0;width:22px;background:linear-gradient(90deg,transparent,rgba(54,39,30,.15));pointer-events:none}
+.page-turn-face.leaf-back:before{content:"";position:absolute;inset:12px;border:1px solid rgba(102,75,53,.15);pointer-events:none}
+@keyframes paperLeafForward{0%{transform:rotateY(0deg);filter:brightness(1)}22%{filter:brightness(.94)}52%{filter:brightness(.78)}78%{filter:brightness(.9)}100%{transform:rotateY(-180deg);filter:brightness(1)}}
+@keyframes paperLeafBackward{0%{transform:rotateY(0deg);filter:brightness(1)}22%{filter:brightness(.94)}52%{filter:brightness(.78)}78%{filter:brightness(.9)}100%{transform:rotateY(180deg);filter:brightness(1)}}
+@media(max-width:820px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.page-turn-leaf{width:100%}.page-turn-leaf.turn-forward{transform-origin:right center}.page-turn-leaf.turn-backward{transform-origin:left center}.page-turn-face{height:100%}}
+
 </style>
 </head>
 <body>
@@ -92,9 +289,9 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
     <div class="prologue-hero">
       <div class="hero-copy">
         <div class="eyebrow">A PRIVATE ARCHIVE FOR THE UNSEEN STORY</div>
-        <h1 class="serif">UNLOCK <span>: ENHYPEN</span></h1>
+        <h1 class="serif">UNLOCK :<span>ENHYPEN</span></h1>
         <div class="tag">앨범 속 세계관을 수집하다</div>
-        <p>흩어진 이야기의 단서를 따라 세계관의 문을 열어보세요. 공개된 기록으로 이야기를 시작하고, 앨범 속 UNLOCK KEY CARD로 나만의 아카이브를 완성할 수 있습니다.</p>
+        <p>흩어진 이야기의 단서를 따라 세계관의 문을 열어보세요. 앨범 속 <span class="nowrap">UNLOCK KEY CARD</span>로 나만의 아카이브를 완성할 수 있습니다.</p>
         <div class="hero-actions"><button class="btn primary" onclick="navigate('timeline')">전체 연대기 보기 <span aria-hidden="true">↗</span></button><button class="btn" onclick="navigate('library')">나만의 책장 가기 <span aria-hidden="true">→</span></button></div>
       </div>
       <div class="hero-symbol" aria-hidden="true">✧</div>
@@ -121,12 +318,12 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
   <!-- LIBRARY -->
   <section class="page" id="page-library">
     <div class="library-top">
-      <div class="page-heading"><div class="section-kicker">UNLOCK ARCHIVE / PERSONAL COLLECTION</div><h1 class="serif">MY LIBRARY</h1><p>데뷔부터 현재까지의 발매 기록을 시간순으로 모았습니다. 봉인된 책은 키카드로 열어보세요.</p></div>
+      <div class="page-heading"><div class="section-kicker">UNLOCK ARCHIVE / PERSONAL COLLECTION</div><h1 class="serif">MY LIBRARY</h1><p>ENHYPEN의 이야기를 한 권씩 전시한 아카이브입니다. 봉인된 책은 키카드로 열어보세요.</p></div>
       <div class="collection-stats"><div class="metric"><small>UNLOCKED BOOKS</small><strong id="unlockedCount">0 / 4</strong></div><div class="metric"><small>MY NOTES</small><strong id="noteCount">0</strong></div></div>
     </div>
     <div class="unlock-callout"><div><b>새로운 스토리를 책장에 추가하세요.</b><p>잠긴 책을 선택하고 해당 책의 키카드를 등록하면 봉인이 풀립니다.</p></div><button class="btn primary" id="openUnlock">＋ KEY CARD 등록</button></div>
     <div class="shelf">
-      <div class="shelf-label"><span>✦ ENHYPEN · CHRONOLOGICAL ARCHIVE</span><span class="tiny">ARCHIVIST · <b id="shelfArchivistName">GUEST</b></span></div>
+      <div class="shelf-label"><span>✦ THE ENHYPEN BOOK EXHIBITION</span><span class="tiny">ARCHIVIST · <b id="shelfArchivistName">GUEST</b></span></div>
       <div class="books-grid" id="booksGrid"></div>
       <div class="shelf-ledge"></div>
     </div>
@@ -217,33 +414,33 @@ const books=[
  {id:'the-sin-bliss',title:'THE SIN : BLISS',sub:'THE SIN SERIES · 02',symbol:'✹',date:'2026.08.21',year:'2026',kind:'8TH MINI ALBUM',code:'THE-SIN-BLISS',color:'#654A38'},
  {id:'parallel-world',title:'THE SIN : PARALLEL WORLD',sub:'THE SIN · SPIN-OFF',symbol:'∞',date:'2026.11.23',year:'2026',kind:'SPIN-OFF SINGLE',code:'THE-SIN-PARALLEL-WORLD',color:'#45505D'}
 ];const coverOptions=[
- {id:'original',label:'ORIGINAL',symbol:'✧',color:'#C8B89D',bg:'linear-gradient(145deg,#7A2730,#19131A)'},
- {id:'jungwon',label:'JUNGWON',symbol:'✧',color:'#B7A4C9',bg:'linear-gradient(145deg,#5B4B70,#181520)',image:'https://i.ytimg.com/vi/cNXeIF1dGBg/hqdefault.jpg'},
- {id:'jay',label:'JAY',symbol:'♜',color:'#C58D79',bg:'linear-gradient(145deg,#784237,#21151A)',image:'https://i.ytimg.com/vi/oPCjiOQcxRY/hqdefault.jpg'},
- {id:'jake',label:'JAKE',symbol:'✦',color:'#C8B89D',bg:'linear-gradient(145deg,#806B4B,#211D1A)',image:'https://i.ytimg.com/vi/qwivRjjPlZU/hqdefault.jpg'},
- {id:'sunghoon',label:'SUNGHOON',symbol:'❄',color:'#9DBDCC',bg:'linear-gradient(145deg,#3E6170,#161B21)',image:'https://i.ytimg.com/vi/ftWK9_qLXyQ/hqdefault.jpg'},
- {id:'sunoo',label:'SUNOO',symbol:'☼',color:'#D6A6A1',bg:'linear-gradient(145deg,#854C59,#25171E)',image:'https://i.ytimg.com/vi/rF640_v3ikE/hqdefault.jpg'},
- {id:'niki',label:'NI-KI',symbol:'♢',color:'#A98EAA',bg:'linear-gradient(145deg,#5B405E,#1A151F)',image:'https://i.ytimg.com/vi/iB3zmnG6UMs/hqdefault.jpg'},
+ {id:'original',label:'ORIGINAL',symbol:'✧',color:'#C8B89D',bg:'linear-gradient(145deg,#6d1a2a,#120d14)'},
+ {id:'jungwon',label:'JUNGWON',symbol:'✧',color:'#B7A4C9',bg:'linear-gradient(145deg,#5B4B70,#181520)',image:'https://realsound.jp/wp-content/uploads/2025/05/20250519-enhypen-08.jpg',position:'50% 22%'},
+ {id:'jay',label:'JAY',symbol:'♜',color:'#C58D79',bg:'linear-gradient(145deg,#784237,#21151A)',image:'https://realsound.jp/wp-content/uploads/2025/05/20250519-enhypen-05.jpg',position:'50% 20%'},
+ {id:'jake',label:'JAKE',symbol:'✦',color:'#C8B89D',bg:'linear-gradient(145deg,#806B4B,#211D1A)',image:'https://realsound.jp/wp-content/uploads/2025/05/20250519-enhypen-03.jpg',position:'50% 20%'},
+ {id:'sunghoon',label:'SUNGHOON',symbol:'❄',color:'#9DBDCC',bg:'linear-gradient(145deg,#3E6170,#161B21)',image:'https://realsound.jp/wp-content/uploads/2025/05/20250519-enhypen-04.jpg',position:'50% 18%'},
+ {id:'sunoo',label:'SUNOO',symbol:'☼',color:'#D6A6A1',bg:'linear-gradient(145deg,#854C59,#25171E)',image:'https://realsound.jp/wp-content/uploads/2025/05/20250519-enhypen-07.jpg',position:'50% 20%'},
+ {id:'niki',label:'NI-KI',symbol:'♢',color:'#A98EAA',bg:'linear-gradient(145deg,#5B405E,#1A151F)',image:'https://realsound.jp/wp-content/uploads/2025/05/20250519-enhypen-09.jpg',position:'50% 20%'},
  {id:'make',label:'MAKE VERSION',symbol:'✥',color:'#E0A58C',bg:'linear-gradient(145deg,#994C37,#29181A)'},
  {id:'you',label:'YOU VERSION',symbol:'⚿',color:'#A9C3E0',bg:'linear-gradient(145deg,#3C618A,#101C2B)'},
  {id:'mine',label:'MINE VERSION',symbol:'❦',color:'#B6B4A5',bg:'linear-gradient(145deg,#636052,#1C1D1D)'},
 ];
 function renderBooks(){
- const grid=$('booksGrid');grid.innerHTML='';let currentYear='';
+ const grid=$('booksGrid');grid.innerHTML='';
  books.forEach(book=>{
-  if(book.open){const divider=document.createElement('div');divider.className='shelf-year-divider';divider.textContent='OPEN ARCHIVE · FOUNDATION';grid.appendChild(divider)}
-  else if(book.year!==currentYear){currentYear=book.year;const divider=document.createElement('div');divider.className='shelf-year-divider';divider.textContent=book.year+' · RELEASE CHRONICLE';grid.appendChild(divider)}
   const isOpen=!!book.open||state.unlocked.includes(book.id);
   const selected=coverOptions.find(c=>c.id===state.cover[book.id]);
   const cover=selected&&selected.id!=='original'?selected:{id:'original',label:'ORIGINAL',symbol:book.symbol,color:book.color,bg:'linear-gradient(145deg,'+book.color+',#111117 90%)'};
-  const slot=document.createElement('div');slot.className='book-slot';
+  const slot=document.createElement('article');slot.className='book-slot'+(book.open?' prologue-slot':'');
   const stateLabel=document.createElement('div');stateLabel.className='book-state';stateLabel.textContent=book.open?'OPEN ARCHIVE':(isOpen?'UNLOCKED · COLLECTED':'SEALED · LOCKED');
   const btn=document.createElement('button');btn.id='book-'+book.id;btn.dataset.bookId=book.id;btn.className='book-object '+(isOpen?'unlocked':'locked')+(book.open?' open-book':'');btn.style.setProperty('--cover-accent',cover.color);
-  if(isOpen){btn.style.background=cover.image?'linear-gradient(180deg,rgba(7,7,12,.12),rgba(7,7,12,.78)),url('+cover.image+') center 28%/cover':'linear-gradient(145deg,'+cover.color+',#111117 90%)'}
-  else{btn.style.background='linear-gradient(145deg,'+book.color+',#111117 90%)'}
-  btn.innerHTML='<span class="cover-top">ENHYPEN · ARCHIVE</span><span class="cover-kind">'+(book.kind||'WORLDVIEW SUMMARY')+'</span><span class="cover-title">'+book.title+'</span><span class="cover-symbol">'+(isOpen?(cover.image?'':cover.symbol):'')+'</span><span class="cover-bottom">'+(book.open?'OPEN THE PROLOGUE':(isOpen?cover.label:'KEY CARD REQUIRED'))+'</span>'+(isOpen?'':'<span class="lock-overlay" aria-label="봉인됨"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M7.5 13V9a6.5 6.5 0 0 1 13 0v4"/><rect x="4" y="13" width="20" height="16" rx="2.5"/><circle cx="14" cy="20" r="1.4"/><path d="M14 21.5v3"/></svg><small>SEALED</small></span>');
+  btn.style.background=cover.image&&isOpen?'#0e0a10':(isOpen?cover.bg:'linear-gradient(145deg,'+book.color+',#111117 90%)');
+  const photo=isOpen&&cover.image?'<img class="book-cover-photo" src="'+cover.image+'" alt="'+cover.label+' · DESIRE : UNLEASH concept photo" loading="lazy" referrerpolicy="no-referrer" style="object-position:'+((cover.position)||'50% 20%')+'" onerror="this.style.display=\'none\'">':'';
+  btn.innerHTML=photo+'<span class="cover-shade"></span><span class="cover-top">ENHYPEN · ARCHIVE</span><span class="cover-kind">'+(book.kind||'WORLDVIEW SUMMARY')+'</span><span class="cover-title">'+book.title+'</span><span class="cover-symbol">'+(isOpen?(cover.image?'':cover.symbol):'')+'</span><span class="cover-bottom">'+(book.open?'OPEN THE PROLOGUE':(isOpen?cover.label:'KEY CARD REQUIRED'))+'</span>'+(isOpen?'':'<span class="lock-overlay" aria-label="봉인됨"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M7.5 13V9a6.5 6.5 0 0 1 13 0v4"/><rect x="4" y="13" width="20" height="16" rx="2.5"/><circle cx="14" cy="20" r="1.4"/><path d="M14 21.5v3"/></svg><small>SEALED</small></span>');
   btn.onclick=()=>isOpen?openReader(book.id):openUnlockModal(book.id);
-  const under=document.createElement('div');under.className='book-title-under';under.textContent=book.date;const type=document.createElement('span');type.className='book-type';type.textContent=book.kind||'OPEN ARCHIVE';under.appendChild(type);
+  const under=document.createElement('div');under.className='book-title-under';
+  const title=document.createElement('b');title.textContent=book.title;const date=document.createElement('span');date.className='book-date';date.textContent=book.date==='OPEN ARCHIVE'?'WORLDVIEW SUMMARY':book.date;
+  const kind=document.createElement('span');kind.className='book-type';kind.textContent=book.kind||'OPEN ARCHIVE';under.append(title,date,kind);
   slot.append(stateLabel,btn,under);grid.appendChild(slot);
  });
  const albums=books.filter(b=>!b.open);const unlocked=albums.filter(b=>state.unlocked.includes(b.id)).length;
@@ -370,7 +567,7 @@ const supportingStoryPages={
 };
 function currentStoryPages(){if(activeBook==='prologue')return prologueStoryPages;if(activeBook==='desire')return storyPages;if(supportingStoryPages[activeBook])return supportingStoryPages[activeBook];return buildAlbumPages(activeBook)}
 function pageStep(){return window.matchMedia('(max-width: 600px)').matches?1:2}
-let activeBook='desire', spreadIndex=0, selectedRange=null, audioCtx=null, bgmMaster=null, bgmOscillators=[];
+let activeBook='desire', spreadIndex=0, selectedRange=null, audioCtx=null, bgmMaster=null, bgmOscillators=[], bgmMelodyTimer=null, bgmMelodyStep=0;
 function openReader(bookId){activeBook=bookId;spreadIndex=0;const b=books.find(x=>x.id===bookId);$('readerBookName').textContent=b.title;$('pageSpread').classList.remove('flip-next','flip-prev');$('readerOverlay').classList.add('show');document.body.style.overflow='hidden';renderSpread();renderNotes();updateSoundButton();}
 function closeReader(){$('readerOverlay').classList.remove('show');document.body.style.overflow='';hideSelectionToolbar();}
 $('closeReader').onclick=closeReader;
@@ -389,23 +586,35 @@ function turnPage(direction){
  leaf.innerHTML='<div class="page-turn-face paper-page leaf-front">'+oldPageHTML+'</div><div class="page-turn-face paper-page leaf-back">'+backPageHTML+'</div>';
  $('pageSpread').appendChild(leaf);isTurningPage=true;spreadIndex=next;
  const finish=()=>{leaf.remove();isTurningPage=false;renderSpread()};leaf.addEventListener('animationend',finish,{once:true});
- setTimeout(()=>{if(isTurningPage)finish()},850);playPageSound();renderNotes();
+ setTimeout(()=>{if(isTurningPage)finish()},1050);playPageSound();renderNotes();
 }
 $('prevSpread').onclick=()=>turnPage(-1);$('nextSpread').onclick=()=>turnPage(1);
 function getAudioContext(){const AudioContext=window.AudioContext||window.webkitAudioContext;if(!AudioContext)return null;if(!audioCtx)audioCtx=new AudioContext();return audioCtx}
 function startAmbientMusic(){try{const ctx=getAudioContext();if(!ctx)return;if(ctx.state==='suspended'){ctx.resume().then(startAmbientNodes).catch(e=>console.warn('Audio resume skipped',e));}else startAmbientNodes()}catch(e){console.warn('Ambient audio unavailable',e)}}
 function startAmbientNodes(){
  if(!state.bgm||!audioCtx||bgmMaster)return;const now=audioCtx.currentTime,master=audioCtx.createGain();
- master.gain.setValueAtTime(.0001,now);master.gain.exponentialRampToValueAtTime(.052,now+3.4);
- const filter=audioCtx.createBiquadFilter();filter.type='lowpass';filter.frequency.setValueAtTime(390,now);filter.Q.value=.58;filter.connect(master);master.connect(audioCtx.destination);
- const layers=[{frequency:55,type:'sine',level:.38,detune:0},{frequency:58.27,type:'sine',level:.13,detune:-5},{frequency:82.41,type:'sine',level:.16,detune:2},{frequency:110,type:'triangle',level:.065,detune:0},{frequency:164.81,type:'sine',level:.023,detune:-3}];
- bgmOscillators=[];layers.forEach(layer=>{const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type=layer.type;osc.frequency.value=layer.frequency;osc.detune.value=layer.detune;gain.gain.value=layer.level;osc.connect(gain);gain.connect(filter);osc.start();bgmOscillators.push(osc)});
- const lfo=audioCtx.createOscillator(),lfoGain=audioCtx.createGain();lfo.frequency.value=.055;lfoGain.gain.value=.004;lfo.connect(lfoGain);lfoGain.connect(master.gain);lfo.start();bgmOscillators.push(lfo);
- const wind=audioCtx.createBufferSource(),windFilter=audioCtx.createBiquadFilter(),windGain=audioCtx.createGain();wind.buffer=makeNoiseBuffer(audioCtx,4,false);wind.loop=true;windFilter.type='lowpass';windFilter.frequency.value=260;windGain.gain.value=.007;wind.connect(windFilter);windFilter.connect(windGain);windGain.connect(master);wind.start();bgmOscillators.push(wind);bgmMaster=master;
+ master.gain.setValueAtTime(.0001,now);master.gain.exponentialRampToValueAtTime(.036,now+4);
+ const filter=audioCtx.createBiquadFilter();filter.type='lowpass';filter.frequency.setValueAtTime(1150,now);filter.Q.value=.48;filter.connect(master);master.connect(audioCtx.destination);
+ const drone=audioCtx.createOscillator(),droneGain=audioCtx.createGain();drone.type='sine';drone.frequency.value=82.41;droneGain.gain.value=.012;drone.connect(droneGain);droneGain.connect(master);drone.start();bgmOscillators=[drone];
+ const undertone=audioCtx.createOscillator(),underGain=audioCtx.createGain();undertone.type='sine';undertone.frequency.value=110;underGain.gain.value=.005;undertone.connect(underGain);underGain.connect(master);undertone.start();bgmOscillators.push(undertone);
+ const wind=audioCtx.createBufferSource(),windFilter=audioCtx.createBiquadFilter(),windGain=audioCtx.createGain();wind.buffer=makeNoiseBuffer(audioCtx,5,false);wind.loop=true;windFilter.type='lowpass';windFilter.frequency.value=210;windGain.gain.value=.002;wind.connect(windFilter);windFilter.connect(windGain);windGain.connect(master);wind.start();bgmOscillators.push(wind);
+ bgmMaster=master;bgmMelodyStep=0;scheduleAmbientMelody();
 }
-function stopAmbientMusic(){if(!audioCtx||!bgmMaster)return;const master=bgmMaster,oscillators=[...bgmOscillators],now=audioCtx.currentTime;master.gain.cancelScheduledValues(now);master.gain.setTargetAtTime(.0001,now,.42);oscillators.forEach(osc=>{try{osc.stop(now+1.8)}catch(e){}});bgmMaster=null;bgmOscillators=[];setTimeout(()=>{oscillators.forEach(osc=>{try{osc.disconnect()}catch(e){}});try{master.disconnect()}catch(e){}if(bgmMaster===master){bgmMaster=null;bgmOscillators=[]}},2000)}
+function scheduleAmbientMelody(){
+ if(!state.bgm||!audioCtx||!bgmMaster)return;
+ const melody=[{f:440,d:.82},{f:523.25,d:.82},{f:659.25,d:.98},{f:587.33,d:.82},{f:523.25,d:.82},{f:392,d:1.02},{f:440,d:.82},{f:493.88,d:1.04},{f:523.25,d:.82},{f:587.33,d:.82},{f:440,d:1.08},{f:392,d:1.18}];
+ const note=melody[bgmMelodyStep%melody.length],now=audioCtx.currentTime;
+ const tone=audioCtx.createOscillator(),toneGain=audioCtx.createGain();tone.type='sine';tone.frequency.value=note.f;toneGain.gain.setValueAtTime(.0001,now);toneGain.gain.linearRampToValueAtTime(.018,now+.12);toneGain.gain.setValueAtTime(.015,now+note.d*.46);toneGain.gain.exponentialRampToValueAtTime(.0001,now+note.d);tone.connect(toneGain);toneGain.connect(bgmMaster);tone.start(now);tone.stop(now+note.d+.02);bgmOscillators.push(tone);
+ const overtone=audioCtx.createOscillator(),overGain=audioCtx.createGain();overtone.type='sine';overtone.frequency.value=note.f*2;overGain.gain.setValueAtTime(.0001,now);overGain.gain.linearRampToValueAtTime(.0035,now+.1);overGain.gain.exponentialRampToValueAtTime(.0001,now+note.d*.78);overtone.connect(overGain);overGain.connect(bgmMaster);overtone.start(now);overtone.stop(now+note.d);bgmOscillators.push(overtone);
+ bgmMelodyStep++;bgmMelodyTimer=setTimeout(scheduleAmbientMelody,(note.d+.05)*1000);
+}
+function stopAmbientMusic(){if(bgmMelodyTimer){clearTimeout(bgmMelodyTimer);bgmMelodyTimer=null}if(!audioCtx||!bgmMaster)return;const master=bgmMaster,oscillators=[...bgmOscillators],now=audioCtx.currentTime;master.gain.cancelScheduledValues(now);master.gain.setTargetAtTime(.0001,now,.42);oscillators.forEach(osc=>{try{osc.stop(now+1.8)}catch(e){}});bgmMaster=null;bgmOscillators=[];setTimeout(()=>{oscillators.forEach(osc=>{try{osc.disconnect()}catch(e){}});try{master.disconnect()}catch(e){}if(bgmMaster===master){bgmMaster=null;bgmOscillators=[]}},2000)}
 function makeNoiseBuffer(ctx,duration,fade=true){const length=Math.max(1,Math.floor(ctx.sampleRate*duration)),buffer=ctx.createBuffer(1,length,ctx.sampleRate),data=buffer.getChannelData(0);for(let i=0;i<length;i++)data[i]=(Math.random()*2-1)*(fade?1-i/length:1);return buffer}
-function playPageSound(){if(!state.sfx)return;try{const ctx=getAudioContext();if(!ctx)return;if(ctx.state==='suspended')ctx.resume();const now=ctx.currentTime,duration=.42,source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),gain=ctx.createGain();source.buffer=makeNoiseBuffer(ctx,duration,true);filter.type='bandpass';filter.frequency.setValueAtTime(1450,now);filter.frequency.exponentialRampToValueAtTime(500,now+duration);filter.Q.value=.65;gain.gain.setValueAtTime(.0001,now);gain.gain.linearRampToValueAtTime(.043,now+.07);gain.gain.exponentialRampToValueAtTime(.0001,now+duration);source.connect(filter);filter.connect(gain);gain.connect(ctx.destination);source.start(now);source.stop(now+duration);const thump=ctx.createOscillator(),thumpGain=ctx.createGain();thump.type='sine';thump.frequency.setValueAtTime(105,now);thump.frequency.exponentialRampToValueAtTime(62,now+.15);thumpGain.gain.setValueAtTime(.0001,now);thumpGain.gain.exponentialRampToValueAtTime(.022,now+.012);thumpGain.gain.exponentialRampToValueAtTime(.0001,now+.17);thump.connect(thumpGain);thumpGain.connect(ctx.destination);thump.start(now);thump.stop(now+.18)}catch(e){console.warn('Page sound unavailable',e)}}
+function playPageSound(){if(!state.sfx)return;try{const ctx=getAudioContext();if(!ctx)return;if(ctx.state==='suspended')ctx.resume();const now=ctx.currentTime;
+ const rustle=ctx.createBufferSource(),rustleFilter=ctx.createBiquadFilter(),rustleGain=ctx.createGain();rustle.buffer=makeNoiseBuffer(ctx,.62,true);rustleFilter.type='bandpass';rustleFilter.frequency.setValueAtTime(2100,now);rustleFilter.frequency.exponentialRampToValueAtTime(620,now+.58);rustleFilter.Q.value=.48;rustleGain.gain.setValueAtTime(.0001,now);rustleGain.gain.linearRampToValueAtTime(.032,now+.09);rustleGain.gain.setValueAtTime(.026,now+.25);rustleGain.gain.exponentialRampToValueAtTime(.0001,now+.62);rustle.connect(rustleFilter);rustleFilter.connect(rustleGain);rustleGain.connect(ctx.destination);rustle.start(now);rustle.stop(now+.63);
+ const flutter=ctx.createBufferSource(),flutterFilter=ctx.createBiquadFilter(),flutterGain=ctx.createGain();flutter.buffer=makeNoiseBuffer(ctx,.24,true);flutterFilter.type='highpass';flutterFilter.frequency.value=2600;flutterGain.gain.setValueAtTime(.0001,now+.17);flutterGain.gain.linearRampToValueAtTime(.012,now+.25);flutterGain.gain.exponentialRampToValueAtTime(.0001,now+.42);flutter.connect(flutterFilter);flutterFilter.connect(flutterGain);flutterGain.connect(ctx.destination);flutter.start(now+.17);flutter.stop(now+.43);
+ const thump=ctx.createOscillator(),thumpGain=ctx.createGain();thump.type='sine';thump.frequency.setValueAtTime(92,now+.42);thump.frequency.exponentialRampToValueAtTime(56,now+.59);thumpGain.gain.setValueAtTime(.0001,now+.42);thumpGain.gain.exponentialRampToValueAtTime(.018,now+.445);thumpGain.gain.exponentialRampToValueAtTime(.0001,now+.61);thump.connect(thumpGain);thumpGain.connect(ctx.destination);thump.start(now+.42);thump.stop(now+.62);
+}catch(e){console.warn('Page sound unavailable',e)}}
 function playUnlockSound(){if(!state.sfx)return;try{const ctx=getAudioContext();if(!ctx)return;if(ctx.state==='suspended')ctx.resume();const now=ctx.currentTime;const click=ctx.createBufferSource(),band=ctx.createBiquadFilter(),clickGain=ctx.createGain();click.buffer=makeNoiseBuffer(ctx,.15,true);band.type='bandpass';band.frequency.value=1700;band.Q.value=1.25;clickGain.gain.setValueAtTime(.0001,now);clickGain.gain.exponentialRampToValueAtTime(.14,now+.008);clickGain.gain.exponentialRampToValueAtTime(.0001,now+.14);click.connect(band);band.connect(clickGain);clickGain.connect(ctx.destination);click.start(now);click.stop(now+.15);const latch=ctx.createOscillator(),latchGain=ctx.createGain();latch.type='triangle';latch.frequency.setValueAtTime(185,now+.035);latch.frequency.exponentialRampToValueAtTime(72,now+.22);latchGain.gain.setValueAtTime(.0001,now+.035);latchGain.gain.exponentialRampToValueAtTime(.09,now+.052);latchGain.gain.exponentialRampToValueAtTime(.0001,now+.27);latch.connect(latchGain);latchGain.connect(ctx.destination);latch.start(now+.035);latch.stop(now+.28);const release=ctx.createOscillator(),releaseGain=ctx.createGain();release.type='sine';release.frequency.setValueAtTime(510,now+.18);release.frequency.exponentialRampToValueAtTime(360,now+.48);releaseGain.gain.setValueAtTime(.0001,now+.18);releaseGain.gain.exponentialRampToValueAtTime(.028,now+.22);releaseGain.gain.exponentialRampToValueAtTime(.0001,now+.51);release.connect(releaseGain);releaseGain.connect(ctx.destination);release.start(now+.18);release.stop(now+.52)}catch(e){console.warn('Unlock sound unavailable',e)}}
 function updateSoundButton(){$('bgmToggle').textContent=state.bgm?'♫ BG MUSIC ON':'♫ BG MUSIC OFF';$('bgmToggle').setAttribute('aria-pressed',String(!!state.bgm));$('globalBgmToggle').innerHTML=state.bgm?'♫ <span>BGM ON</span>':'♫ <span>BGM OFF</span>';$('globalBgmToggle').setAttribute('aria-pressed',String(!!state.bgm));$('globalBgmToggle').title=state.bgm?'배경음악 끄기':'배경음악 켜기';$('sfxToggle').textContent=state.sfx?'♩ PAGE SFX ON':'♩ PAGE SFX OFF';$('sfxToggle').setAttribute('aria-pressed',String(!!state.sfx))}
 function toggleBgm(){state.bgm=!state.bgm;state.bgmUserSet=true;persist();if(state.bgm)startAmbientMusic();else stopAmbientMusic();updateSoundButton();toast(state.bgm?'스산한 배경음악을 켰습니다.':'배경음악을 껐습니다.')}
@@ -433,8 +642,8 @@ window.addEventListener('resize',()=>{if($('readerOverlay').classList.contains('
 $('coverCustomize').onclick=()=>openCoverModal();
 function openCoverModal(){
  const selected=state.cover[activeBook]||'original';
- const options=coverOptions.map(c=>'<button class="cover-option '+(c.id===selected?'selected':'')+'" data-cover="'+c.id+'"><span class="cover-swatch" style="background:'+c.bg+';color:'+c.color+'">'+(c.image?'<img src="'+c.image+'" alt="'+c.label+' 콘셉트 이미지" loading="lazy" onerror="this.style.display=\'none\'">':c.symbol)+'</span><small>'+c.label+'</small>'+(c.image?'<span class="cover-source">DAY&NIGHT CONCEPT FILM</span>':'')+'</button>').join('');
- openModal('<div class="modal-kicker">PERSONALIZE YOUR BOOK</div><h2 id="modalTitle">북커버 꾸미기</h2><p>멤버별 이미지는 동일한 공식 THE SIN : PARALLEL WORLD DAY&NIGHT 콘셉트 필름 시리즈에서 골랐습니다.</p><div class="cover-grid">'+options+'</div><div class="modal-actions"><button class="btn" id="coverCancel">취소</button></div>');
+ const options=coverOptions.map(c=>'<button class="cover-option '+(c.id===selected?'selected':'')+'" data-cover="'+c.id+'"><span class="cover-swatch" style="background:'+c.bg+';color:'+c.color+'">'+(c.image?'<img src="'+c.image+'" alt="'+c.label+' DESIRE UNLEASH 콘셉트 포토" loading="lazy" referrerpolicy="no-referrer" style="object-position:'+((c.position)||'50% 20%')+'" onerror="this.style.display=\'none\'">':c.symbol)+'</span><small>'+c.label+'</small>'+(c.image?'<span class="cover-source">DESIRE : UNLEASH · MAKE</span>':'')+'</button>').join('');
+ openModal('<div class="modal-kicker">PERSONALIZE YOUR BOOK</div><h2 id="modalTitle">북커버 꾸미기</h2><p>모든 멤버 사진은 DESIRE : UNLEASH의 MAKE 버전 콘셉트 포토로 통일했습니다.</p><div class="cover-grid">'+options+'</div><div class="modal-actions"><button class="btn" id="coverCancel">취소</button></div>');
  document.querySelectorAll('[data-cover]').forEach(btn=>btn.onclick=()=>{state.cover[activeBook]=btn.dataset.cover;persist();renderBooks();closeModal();toast('새로운 표지가 책장에 적용되었습니다.')});$('coverCancel').onclick=closeModal;
 }
 
