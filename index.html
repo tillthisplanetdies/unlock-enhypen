@@ -256,7 +256,29 @@ const supportingStoryPages={
   {label:'ROMANCE : UNTOLD · ARCHIVE NOTE',title:'02. 말하지 못한 마음',paragraphs:['ROMANCE : UNTOLD는 새로운 ROMANCE 시리즈의 시작으로 소개된 앨범입니다. 이 기록은 서로 다른 세계와 숨겨진 정체라는 핵심 콘셉트를 요약합니다.','※ 이 스토리 북 샘플은 기존 앨범의 모든 설정을 하나의 시간선으로 연결하지 않습니다.']}
  ]
 };
-function currentStoryPages(){const base=activeBook==='desire'?storyPages:(supportingStoryPages[activeBook]||storyPages);return base.length>=6?base:base.concat(base).slice(0,6)}
+function currentStoryPages(){
+ if(activeBook==='desire')return storyPages.concat([
+  {label:'THE COST OF FOREVER',title:'05. 영원의 대가',paragraphs:['영원은 시간을 늘리는 일이 아니라, 지금의 선택을 끝없이 이어갈 책임을 받아들이는 일일지도 모른다.','그는 답을 정해 두지 않았다. 상대의 마음이 닿을 때까지 기다리는 것도 사랑의 일부라는 사실을 배워가고 있었다.']},
+  {label:'THE ARCHIVIST’S MARGIN',title:'06. 기록자의 여백',paragraphs:['이 책의 마지막 장은 결론 대신 질문을 남긴다. 사랑은 어디까지 욕망을 허락할 수 있는가.','이 문장은 공식 서사의 결말이 아닌, 앨범의 핵심 테마를 바탕으로 구성한 팬메이드 해석의 여백이다. 당신의 답을 이곳에 남겨 보라.']}
+ ]);
+ const titles={
+ dayone:['첫 번째 경계','새로운 세계의 문턱','낯선 감각','처음 마주한 선택','시작의 의미','기록자의 여백'],
+ carnival:['낯선 축제','화려함의 이면','새로운 규칙','적응의 시간','경계의 흔들림','기록자의 여백'],
+ dilemma:['선택의 미로','수많은 욕망','엇갈리는 가치','결정의 무게','답을 향한 질문','기록자의 여백'],
+ answer:['질문 이후','선택의 흔적','다시 바라본 세계','스스로 정한 방향','답의 형태','기록자의 여백'],
+ manifesto:['우리의 목소리','규칙에 던진 질문','스스로 정한 길','함께하는 선언','내일을 향해','기록자의 여백'],
+ dark:['잊힌 약속','기억의 저편','희생의 흔적','저주의 그림자','운명과 선택','기록자의 여백'],
+ orange:['유한한 시간','오늘을 선택하다','빛이 머무는 순간','사랑의 온도','영원보다 지금','기록자의 여백'],
+ romance:['숨겨진 정체','말하지 못한 마음','서로 다른 세계','가까워지는 거리','비밀과 신뢰','기록자의 여백']
+ };
+ const themes={dayone:'경계와 시작',carnival:'낯섦과 적응',dilemma:'욕망과 선택',answer:'선택과 응답',manifesto:'자기 선언과 연대',dark:'희생과 기억',orange:'유한함과 사랑',romance:'정체성과 관계'};
+ const book=books.find(b=>b.id===activeBook),heads=titles[activeBook]||titles.dark,theme=themes[activeBook]||'기억과 선택';
+ return heads.map((h,i)=>({label:(book?.title||'ARCHIVE')+' · FAN-MADE READING',title:String(i+1).padStart(2,'0')+'. '+h,paragraphs:[
+  (i===0?book.title+'의 앨범 콘셉트에서 출발해 ':'이 장은 ')+theme+'이라는 주제를 따라가는 팬메이드 기록이다. 공개된 콘셉트에서 읽을 수 있는 감정의 방향을 정리하며, 공식 서사의 장면을 재현하지 않는다.',
+  h+'은 같은 앨범을 다른 각도에서 바라보게 한다. 앨범의 이미지와 메시지를 하나의 정답으로 고정하지 않고 여러 가능성을 열어 둔 채 읽어 볼 수 있다.',
+  i===5?'마지막 여백에는 기록자의 해석을 남겨 보라. 이 아카이브는 하나의 결론보다 각자의 감상과 질문을 보관하기 위해 존재한다.':'이 기록은 공식 설정의 추가나 사건의 확정이 아닌 감상에 기반한 해석이다. 서로 다른 앨범의 사건이 반드시 하나의 시간선으로 이어진다고 단정하지 않는다.'
+ ]}));
+}
 function pageStep(){return window.matchMedia('(max-width: 600px)').matches?1:2}
 let activeBook='desire', spreadIndex=0, selectedRange=null, audioCtx=null, cameraStream=null, cameraFrame=0;
 function openReader(bookId){activeBook=bookId;spreadIndex=0;const b=books.find(x=>x.id===bookId);$('readerBookName').textContent=b.title;$('readerOverlay').classList.add('show');document.body.style.overflow='hidden';renderSpread();renderNotes();updateSoundButton();}
