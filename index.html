@@ -36,6 +36,36 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 @media(max-width:820px){.header-inner{min-height:68px}.brand{min-width:0}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#111117;border-bottom:1px solid var(--line);padding:17px 23px;flex-direction:column;align-items:stretch;gap:12px}.nav.open{display:flex}.nav-group{justify-content:flex-start;flex-wrap:wrap;gap:14px}.nav-label{display:block;width:100%}.nav-divider{width:100%;height:1px}.menu-toggle{display:block}.header-actions{margin-left:auto}.app{padding:30px 22px 100px}.character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reader-layout{grid-template-columns:1fr}.notes-panel{position:static}.notes-body{max-height:260px}.mobile-notes-toggle{display:inline-flex}.unlock-callout{align-items:flex-start;flex-direction:column}.hero-symbol{right:6%;opacity:.5}}
 @media(max-width:600px){.header-inner{padding:0 14px;gap:10px}.brand-mark{width:32px;height:32px}.brand-text{font-size:11px}.brand-text small{font-size:7px}.identity-btn{padding:6px 8px;font-size:9px}.identity-btn .identity-role{display:none}.app{padding:23px 14px 105px}.page-heading h1{font-size:31px}.page-heading p{font-size:12px}.prologue-hero{min-height:410px;padding:25px 21px;align-items:flex-start}.hero-copy{padding-top:14px}.hero-copy h1{font-size:47px}.hero-copy p{font-size:12px}.hero-symbol{width:125px;height:125px;font-size:59px;right:8%;bottom:8%;opacity:.3}.hero-actions .btn{flex:1}.story-carousel{grid-template-columns:32px minmax(0,1fr) 32px;gap:6px}.carousel-arrow{font-size:17px}.story-card{min-height:290px;padding:22px 18px}.story-card h3{font-size:31px}.story-card p{font-size:12px}.story-card:after{font-size:170px;right:7px}.open-highlights{grid-template-columns:1fr;gap:9px}.info-tile{padding:14px}.section-title{align-items:flex-start;flex-direction:column}.timeline-wrap{padding-left:22px}.timeline-wrap:before{left:7px}.timeline-item:before{left:-20px}.timeline-button{grid-template-columns:1fr 22px;gap:5px;padding:14px}.timeline-date{grid-column:1/-1}.timeline-album{font-size:13px}.timeline-desc{font-size:10px}.timeline-detail{margin:0 6px;padding:13px}.character-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.character-card{min-height:220px}.character-art{height:115px}.character-symbol{font-size:48px}.character-info{padding:11px}.character-info .member-name{font-size:13px}.character-info p{font-size:9px}.library-top{align-items:flex-start}.collection-stats{width:100%}.metric{flex:1;min-width:0}.unlock-callout{padding:15px}.shelf{padding:17px 12px 0}.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px;padding:8px 3px 0}.book-object{height:220px;max-width:158px}.book-object .cover-title{font-size:23px}.shelf-ledge{margin:0 -12px}.library-footer{align-items:flex-start;flex-direction:column}.reader-overlay{padding:12px}.reader-shell{min-height:calc(100vh - 24px)}.reader-top{align-items:flex-start;flex-direction:column}.reader-top-actions{width:100%}.reader-top-actions .btn{flex:1}.reader-layout{padding:13px 0;gap:12px}.page-spread{grid-template-columns:1fr;min-height:0}.paper-page{min-height:500px;padding:27px 24px}.paper-page:nth-child(2){display:none}.paper-page h3{font-size:25px}.reader-paragraph{font-size:12px}.reader-controls{gap:6px}.reader-controls .btn{min-width:0;padding:10px 12px;flex:1}.notes-panel{display:none}.notes-panel.mobile-open{display:block}.notes-body{max-height:260px}.mobile-notes-toggle{width:100%;justify-content:center}.selection-toolbar{left:10px!important;right:10px;bottom:16px;top:auto!important;justify-content:center;flex-wrap:wrap}.selection-toolbar span{display:none}.modal{padding:23px 19px}.cover-grid{grid-template-columns:repeat(2,1fr)}.footer{font-size:8px}.mobile-bottom{position:fixed;z-index:45;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(15,15,21,.96);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 5px calc(8px + env(safe-area-inset-bottom))}.mobile-bottom button{border:0;background:none;color:#8D8790;font-size:9px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px}.mobile-bottom button span{font-size:16px}.mobile-bottom button.active{color:var(--gold2)}}
 @media(min-width:601px) and (max-width:820px){.books-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.paper-page{padding:28px}}
+.header-sound-btn{border:1px solid var(--line);border-radius:999px;background:#17161E;color:var(--gold2);padding:8px 10px;font-size:10px;letter-spacing:.08em;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.header-sound-btn:hover{border-color:var(--gold);background:rgba(200,184,157,.08)}
+.shelf-year-divider{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:13px 5px 2px;color:var(--gold);font-size:9px;letter-spacing:.2em}
+.shelf-year-divider:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.book-object.locked{filter:grayscale(1) brightness(.52);cursor:pointer}
+.book-object .cover-kind{font-size:7px;letter-spacing:.12em;color:#D7C6AF;text-align:center}
+.book-object .lock-overlay{z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(6,7,11,.55)}
+.book-object .lock-overlay svg{width:42px;height:48px;filter:drop-shadow(0 4px 12px rgba(0,0,0,.55));stroke:#DED6CE;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.book-object .lock-overlay small{font-size:7px;letter-spacing:.2em;color:#E7DFD6}
+.book-object.unlocking{animation:unlockReveal 1.05s cubic-bezier(.2,.8,.2,1) both}
+@keyframes unlockReveal{0%{filter:grayscale(1) brightness(.55);transform:scale(.97)}36%{filter:grayscale(.1) brightness(1.5);transform:scale(1.055);box-shadow:0 0 42px rgba(200,184,157,.42)}72%{filter:saturate(1.18) brightness(1.08);transform:scale(1.015)}100%{filter:none;transform:translateY(0)}}
+.book-title-under .book-type{display:block;margin-top:3px;color:#8E8790;font-size:7px;letter-spacing:.1em}
+.cover-swatch{position:relative;overflow:hidden}
+.cover-swatch img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}
+.cover-option .cover-source{display:block;margin-top:5px;color:#8C8590;font-size:7px;line-height:1.4;letter-spacing:.04em}
+.qr-scan-area{margin-top:13px;padding:10px;border:1px solid rgba(200,184,157,.22);border-radius:12px;background:#0D0D12}
+.qr-scan-area.hidden{display:none}
+.qr-video-wrap{position:relative;width:100%;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#050509}
+.qr-video-wrap video{width:100%;height:100%;object-fit:cover}
+.qr-target{position:absolute;inset:16%;border:1px solid rgba(226,209,178,.88);box-shadow:0 0 0 999px rgba(0,0,0,.18);border-radius:12px;pointer-events:none}
+.qr-status{font-size:9px;color:#CFC4B7;line-height:1.65;margin-top:8px;min-height:15px}
+.page-spread{position:relative;isolation:isolate;overflow:hidden;transform-style:preserve-3d}
+.page-turn-leaf{position:absolute;top:0;bottom:0;width:50%;z-index:9;transform-style:preserve-3d;backface-visibility:visible;pointer-events:none;box-shadow:0 8px 25px rgba(0,0,0,.22)}
+.page-turn-leaf.turn-forward{right:0;transform-origin:left center;animation:paperLeafForward .72s cubic-bezier(.44,.08,.2,1) both}
+.page-turn-leaf.turn-backward{left:0;transform-origin:right center;animation:paperLeafBackward .72s cubic-bezier(.44,.08,.2,1) both}
+.page-turn-face{position:absolute;inset:0;margin:0;min-height:100%;background:linear-gradient(95deg,#E9E0D2,#F5EFE4 45%,#E7DDCE);color:#27232A;backface-visibility:hidden;overflow:hidden}
+.page-turn-face.leaf-back{transform:rotateY(180deg);background:linear-gradient(90deg,#DCD1C1,#F0E8DA 35%,#E8DFD0)}
+@keyframes paperLeafForward{0%{transform:rotateY(0);filter:brightness(1)}45%{filter:brightness(.88)}100%{transform:rotateY(-180deg);filter:brightness(1)}}
+@keyframes paperLeafBackward{0%{transform:rotateY(0);filter:brightness(1)}45%{filter:brightness(.88)}100%{transform:rotateY(180deg);filter:brightness(1)}}
+@media(max-width:600px){.header-sound-btn{padding:7px 8px;font-size:11px}.header-sound-btn span{display:none}.header-actions{gap:6px}.page-turn-leaf{width:100%}.shelf-year-divider{padding-top:10px}}
 </style>
 </head>
 <body>
@@ -50,6 +80,7 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
       <div class="nav-group"><span class="nav-label">UNLOCK ARCHIVE</span><button class="nav-link" data-page="library">LIBRARY</button></div>
     </nav>
     <div class="header-actions">
+      <button class="header-sound-btn" id="globalBgmToggle" type="button" aria-pressed="false" title="배경음악 켜기">♫ <span>BGM OFF</span></button>
       <button class="identity-btn" id="identityBtn"><span class="identity-dot" id="identityInitial">A</span><span><span class="identity-role">ARCHIVIST · </span><b id="identityName">GUEST</b></span></button>
       <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기">☰</button>
     </div>
@@ -68,16 +99,6 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
       </div>
       <div class="hero-symbol" aria-hidden="true">✧</div>
     </div>
-    <div class="section-title"><div><div class="section-kicker">3 MINUTE WORLDVIEW GUIDE</div><h2>세계관, 3분 안에 시작하기</h2><p>카드를 넘기며 핵심 서사의 큰 흐름을 먼저 살펴보세요.</p></div><span class="tag">01 / 03 · OPEN ACCESS</span></div>
-    <div class="story-carousel">
-      <button class="carousel-arrow" id="storyPrev" aria-label="이전 카드">‹</button>
-      <article class="story-card panel" id="storyCard" data-number="01">
-        <div><span class="eyebrow" id="storyEyebrow">CHAPTER 01 · THE AWAKENING</span><h3 id="storyTitle">운명의 각성</h3><p id="storyBody">평범한 소년들은 낯선 운명과 마주하고, 뱀파이어라는 존재와 그들을 묶는 오래된 관계를 알아가기 시작합니다.</p></div>
-        <div class="card-foot"><span id="storyCounter">01 / 03</span><span>✦</span><span>SWIPE OR CLICK TO EXPLORE</span></div>
-      </article>
-      <button class="carousel-arrow" id="storyNext" aria-label="다음 카드">›</button>
-    </div>
-    <div class="carousel-dots" id="storyDots"><button class="dot active" data-index="0" aria-label="카드 1"></button><button class="dot" data-index="1" aria-label="카드 2"></button><button class="dot" data-index="2" aria-label="카드 3"></button></div>
     <div class="section-title"><div><div class="section-kicker">HOW TO EXPLORE</div><h2>두 가지 방식으로 만나는 아카이브</h2></div></div>
     <div class="open-highlights">
       <article class="info-tile"><b>01 · OPEN ARCHIVE</b><p>링크만으로 누구나 접근할 수 있는 공개 영역. 프롤로그, 앨범 발매 흐름, 인물 파일을 확인할 수 있습니다.</p></article>
@@ -100,12 +121,12 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
   <!-- LIBRARY -->
   <section class="page" id="page-library">
     <div class="library-top">
-      <div class="page-heading"><div class="section-kicker">UNLOCK ARCHIVE / PERSONAL COLLECTION</div><h1 class="serif">MY LIBRARY</h1><p>앨범 속 UNLOCK KEY CARD로 해금한 이야기를 나만의 책장에 모아보세요.</p></div>
+      <div class="page-heading"><div class="section-kicker">UNLOCK ARCHIVE / PERSONAL COLLECTION</div><h1 class="serif">MY LIBRARY</h1><p>데뷔부터 현재까지의 발매 기록을 시간순으로 모았습니다. 봉인된 책은 키카드로 열어보세요.</p></div>
       <div class="collection-stats"><div class="metric"><small>UNLOCKED BOOKS</small><strong id="unlockedCount">0 / 4</strong></div><div class="metric"><small>MY NOTES</small><strong id="noteCount">0</strong></div></div>
     </div>
-    <div class="unlock-callout"><div><b>새로운 스토리를 책장에 추가하세요.</b><p>앨범에 동봉된 UNLOCK KEY CARD를 스캔하거나 데모 인증을 통해 스토리를 해금할 수 있습니다.</p></div><button class="btn primary" id="openUnlock">＋ KEY CARD 등록</button></div>
+    <div class="unlock-callout"><div><b>새로운 스토리를 책장에 추가하세요.</b><p>잠긴 책을 선택하고 해당 책의 키카드를 등록하면 봉인이 풀립니다.</p></div><button class="btn primary" id="openUnlock">＋ KEY CARD 등록</button></div>
     <div class="shelf">
-      <div class="shelf-label"><span>✦ YOUR NARRATIVE BOOKSHELF</span><span class="tiny">ARCHIVIST · <b id="shelfArchivistName">GUEST</b></span></div>
+      <div class="shelf-label"><span>✦ ENHYPEN · CHRONOLOGICAL ARCHIVE</span><span class="tiny">ARCHIVIST · <b id="shelfArchivistName">GUEST</b></span></div>
       <div class="books-grid" id="booksGrid"></div>
       <div class="shelf-ledge"></div>
     </div>
@@ -149,17 +170,6 @@ function persist(){try{localStorage.setItem(STORE_KEY,JSON.stringify(state));}ca
 const $=id=>document.getElementById(id);
 function toast(message){const el=$('toast');el.textContent=message;el.style.opacity='1';el.style.transform='translate(-50%,0)';clearTimeout(toast.timer);toast.timer=setTimeout(()=>{el.style.opacity='0';el.style.transform='translate(-50%,20px)'},2300)}
 
-const prologueCards=[
- {eyebrow:'CARD 01 · THE AWAKENING',title:'운명의 각성',body:'평범한 소년들은 낯선 운명과 마주하고, 뱀파이어라는 존재와 그들을 묶는 오래된 관계를 알아가기 시작합니다. 이들의 이야기는 정체성과 운명에 대한 질문에서 출발합니다.',foot:'BEGIN WITH THE ORIGIN'},
- {eyebrow:'CARD 02 · BETWEEN WORLDS',title:'경계의 시련',body:'인간의 세계와 뱀파이어의 숙명 사이에서 관계와 선택은 끊임없이 시험받습니다. 각 앨범과 영상 콘텐츠는 서로 다른 시선으로 욕망, 사랑, 기억과 운명의 테마를 펼쳐 보입니다.',foot:'TRACE THE CONNECTIONS'},
- {eyebrow:'CARD 03 · DESIRE : UNLEASH',title:'욕망의 해방',body:'미니 6집은 사랑하는 상대도 자신과 같은 뱀파이어가 되기를 바라는 욕망과, 그 선택이 상대에게 상처를 줄 수 있다는 두려움 사이의 긴장을 담습니다. 사랑과 욕망이 충돌하는 지점을 따라가 보세요.',foot:'ENTER THE DESIRE : UNLEASH ERA'}
-];
-let prologueIndex=0;
-function renderPrologueCard(){const c=prologueCards[prologueIndex];$('storyCard').dataset.number=String(prologueIndex+1).padStart(2,'0');$('storyEyebrow').textContent=c.eyebrow;$('storyTitle').textContent=c.title;$('storyBody').textContent=c.body;$('storyCounter').textContent=String(prologueIndex+1).padStart(2,'0')+' / 03';document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===prologueIndex));}
-function changePrologue(n){prologueIndex=(n+prologueCards.length)%prologueCards.length;renderPrologueCard()}
-$('storyPrev').onclick=()=>changePrologue(prologueIndex-1);$('storyNext').onclick=()=>changePrologue(prologueIndex+1);document.querySelectorAll('.dot').forEach(d=>d.onclick=()=>changePrologue(Number(d.dataset.index)));
-let touchX=null;$('storyCard').addEventListener('touchstart',e=>touchX=e.changedTouches[0].clientX,{passive:true});$('storyCard').addEventListener('touchend',e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>45)changePrologue(prologueIndex+(dx<0?1:-1));touchX=null},{passive:true});
-
 const timelineData=[
  {date:'2020.11',album:'BORDER : DAY ONE',summary:'ENHYPEN의 데뷔 앨범. 연결과 경계라는 테마를 통해 새로운 세계에 들어선 소년들의 출발점을 제시합니다.',detail:'데뷔 앨범의 두 가지 콘셉트는 서로 다른 세계 사이에 놓인 소년들의 감정과 선택을 보여줍니다. 이 항목은 발매 시기와 앨범 콘셉트를 정리한 기록입니다.'},
  {date:'2021.04',album:'BORDER : CARNIVAL',summary:'낯선 세계에 적응하는 과정과 화려함 뒤의 혼란을 다루는 앨범.',detail:'전작에서 이어지는 경계의 감각을 확장하고, 새로운 환경에 놓인 소년들의 감정과 내면을 표현합니다.'},
@@ -186,25 +196,59 @@ function renderMembers(){const grid=$('characterGrid');grid.innerHTML='';members
 function openCharacterModal(m,i){openModal(`<div class="modal-kicker">CHARACTER FILE · NO. 0${i+1}</div><h2 id="modalTitle">${m.name} <span class="muted" style="font-size:14px">${m.en}</span></h2><div class="character-detail"><b>${m.tag}</b><p>${m.desc}</p><p>${m.detail}</p></div><p class="tiny">본 카드는 공개형 아카이브 UI 시연을 위한 콘셉트 카드입니다. 공식 프로필 및 공식 세계관 설정과 구분해 사용해 주세요.</p><div class="modal-actions"><button class="btn primary" onclick="closeModal()">확인</button></div>`)}
 
 const books=[
- {id:'dark',title:'DARK BLOOD',sub:'THE FATED BOND',symbol:'☾',date:'2023',code:'DARK-BLOOD',color:'#68252D'},
- {id:'orange',title:'ORANGE BLOOD',sub:'A FINITE LOVE',symbol:'✦',date:'2023',code:'ORANGE-BLOOD',color:'#8A4A35'},
- {id:'romance',title:'ROMANCE : UNTOLD',sub:'HIDDEN IDENTITIES',symbol:'❦',date:'2024',code:'ROMANCE-UNTOLD',color:'#354E68'},
- {id:'desire',title:'DESIRE : UNLEASH',sub:'THE DESIRE',symbol:'✧',date:'2025',code:'DESIRE-UNLOCK',color:'#74252C'}
-];
-const coverOptions=[
- {id:'original',label:'ORIGINAL',symbol:'✧',color:'#74252C',bg:'linear-gradient(145deg,#8E3037,#25151C)'},
- {id:'jungwon',label:'JUNGWON',symbol:'✧',color:'#B7A4C9',bg:'linear-gradient(145deg,#5B4B70,#181520)'},
- {id:'heeseung',label:'HEESEUNG',symbol:'☾',color:'#B9C1D8',bg:'linear-gradient(145deg,#46536E,#171A25)'},
- {id:'jay',label:'JAY',symbol:'♜',color:'#C58D79',bg:'linear-gradient(145deg,#784237,#21151A)'},
- {id:'jake',label:'JAKE',symbol:'✦',color:'#C8B89D',bg:'linear-gradient(145deg,#806B4B,#211D1A)'},
- {id:'sunghoon',label:'SUNGHOON',symbol:'❄',color:'#9DBDCC',bg:'linear-gradient(145deg,#3E6170,#161B21)'},
- {id:'sunoo',label:'SUNOO',symbol:'☼',color:'#D6A6A1',bg:'linear-gradient(145deg,#854C59,#25171E)'},
- {id:'niki',label:'NI-KI',symbol:'♢',color:'#A98EAA',bg:'linear-gradient(145deg,#5B405E,#1A151F)'},
+ {id:'prologue',title:'PROLOGUE',sub:'THE ARCHIVE BEGINS',symbol:'✦',date:'OPEN ARCHIVE',year:'OPEN',kind:'WORLDVIEW SUMMARY',code:'',color:'#C8B89D',open:true},
+ {id:'border-day-one',title:'BORDER : DAY ONE',sub:'THE FIRST BORDER',symbol:'☾',date:'2020.11.30',year:'2020',kind:'1ST MINI ALBUM',code:'BORDER-DAY-ONE',color:'#67313B'},
+ {id:'border-carnival',title:'BORDER : CARNIVAL',sub:'A NEW WORLD',symbol:'✦',date:'2021.04.26',year:'2021',kind:'2ND MINI ALBUM',code:'BORDER-CARNIVAL',color:'#8B4D48'},
+ {id:'border-hakanai',title:'BORDER : 儚い',sub:'JAPAN DEBUT SINGLE',symbol:'❖',date:'2021.07.06',year:'2021',kind:'JAPAN 1ST SINGLE',code:'BORDER-HAKANAI',color:'#4E5368'},
+ {id:'dimension-dilemma',title:'DIMENSION : DILEMMA',sub:'BETWEEN DESIRE & CHOICE',symbol:'◇',date:'2021.10.12',year:'2021',kind:'1ST STUDIO ALBUM',code:'DIMENSION-DILEMMA',color:'#6C4A5F'},
+ {id:'dimension-answer',title:'DIMENSION : ANSWER',sub:'THE ANSWER WITHIN',symbol:'✧',date:'2022.01.10',year:'2022',kind:'1ST STUDIO REPACKAGE',code:'DIMENSION-ANSWER',color:'#6A6A7A'},
+ {id:'dimension-senkou',title:'DIMENSION : 閃光',sub:'JAPAN SINGLE',symbol:'✦',date:'2022.05.03',year:'2022',kind:'JAPAN 2ND SINGLE',code:'DIMENSION-SENKOU',color:'#44586D'},
+ {id:'manifesto',title:'MANIFESTO : DAY 1',sub:'DECLARE YOURSELF',symbol:'♜',date:'2022.07.04',year:'2022',kind:'3RD MINI ALBUM',code:'MANIFESTO-DAY-1',color:'#76523F'},
+ {id:'sadame',title:'定め · SADAME',sub:'JAPAN 1ST STUDIO ALBUM',symbol:'⟡',date:'2022.10.26',year:'2022',kind:'JAPAN 1ST STUDIO ALBUM',code:'SADAME',color:'#615044'},
+ {id:'dark',title:'DARK BLOOD',sub:'THE FATED BOND',symbol:'☾',date:'2023.05.22',year:'2023',kind:'4TH MINI ALBUM',code:'DARK-BLOOD',color:'#68252D'},
+ {id:'you',title:'結 · YOU',sub:'JAPAN SINGLE',symbol:'❦',date:'2023.09.05',year:'2023',kind:'JAPAN 3RD SINGLE',code:'YOU',color:'#6A4B54'},
+ {id:'orange',title:'ORANGE BLOOD',sub:'A FINITE LOVE',symbol:'✦',date:'2023.11.17',year:'2023',kind:'5TH MINI ALBUM',code:'ORANGE-BLOOD',color:'#8A4A35'},
+ {id:'memorabilia',title:'MEMORABILIA',sub:'DARK MOON SPECIAL ALBUM',symbol:'✥',date:'2024.05.13',year:'2024',kind:'SPECIAL ALBUM',code:'MEMORABILIA',color:'#49334B'},
+ {id:'romance',title:'ROMANCE : UNTOLD',sub:'HIDDEN IDENTITIES',symbol:'❦',date:'2024.07.12',year:'2024',kind:'2ND STUDIO ALBUM',code:'ROMANCE-UNTOLD',color:'#354E68'},
+ {id:'daydream',title:'ROMANCE : UNTOLD -daydream-',sub:'A DREAM WITHIN ROMANCE',symbol:'☼',date:'2024.11.11',year:'2024',kind:'2ND STUDIO REPACKAGE',code:'ROMANCE-UNTOLD-DAYDREAM',color:'#59627A'},
+ {id:'desire',title:'DESIRE : UNLEASH',sub:'THE DESIRE',symbol:'✧',date:'2025.06.05',year:'2025',kind:'6TH MINI ALBUM',code:'DESIRE-UNLOCK',color:'#74252C'},
+ {id:'yoi',title:'宵 · YOI',sub:'JAPAN SINGLE',symbol:'☽',date:'2025.07.29',year:'2025',kind:'JAPAN 4TH SINGLE',code:'YOI',color:'#5A405B'},
+ {id:'the-sin-vanish',title:'THE SIN : VANISH',sub:'THE SIN SERIES · 01',symbol:'⛓',date:'2026.01.16',year:'2026',kind:'7TH MINI ALBUM',code:'THE-SIN-VANISH',color:'#3A4554'},
+ {id:'the-sin-bliss',title:'THE SIN : BLISS',sub:'THE SIN SERIES · 02',symbol:'✹',date:'2026.08.21',year:'2026',kind:'8TH MINI ALBUM',code:'THE-SIN-BLISS',color:'#654A38'},
+ {id:'parallel-world',title:'THE SIN : PARALLEL WORLD',sub:'THE SIN · SPIN-OFF',symbol:'∞',date:'2026.11.23',year:'2026',kind:'SPIN-OFF SINGLE',code:'THE-SIN-PARALLEL-WORLD',color:'#45505D'}
+];const coverOptions=[
+ {id:'original',label:'ORIGINAL',symbol:'✧',color:'#C8B89D',bg:'linear-gradient(145deg,#7A2730,#19131A)'},
+ {id:'jungwon',label:'JUNGWON',symbol:'✧',color:'#B7A4C9',bg:'linear-gradient(145deg,#5B4B70,#181520)',image:'https://i.ytimg.com/vi/cNXeIF1dGBg/hqdefault.jpg'},
+ {id:'jay',label:'JAY',symbol:'♜',color:'#C58D79',bg:'linear-gradient(145deg,#784237,#21151A)',image:'https://i.ytimg.com/vi/oPCjiOQcxRY/hqdefault.jpg'},
+ {id:'jake',label:'JAKE',symbol:'✦',color:'#C8B89D',bg:'linear-gradient(145deg,#806B4B,#211D1A)',image:'https://i.ytimg.com/vi/qwivRjjPlZU/hqdefault.jpg'},
+ {id:'sunghoon',label:'SUNGHOON',symbol:'❄',color:'#9DBDCC',bg:'linear-gradient(145deg,#3E6170,#161B21)',image:'https://i.ytimg.com/vi/ftWK9_qLXyQ/hqdefault.jpg'},
+ {id:'sunoo',label:'SUNOO',symbol:'☼',color:'#D6A6A1',bg:'linear-gradient(145deg,#854C59,#25171E)',image:'https://i.ytimg.com/vi/rF640_v3ikE/hqdefault.jpg'},
+ {id:'niki',label:'NI-KI',symbol:'♢',color:'#A98EAA',bg:'linear-gradient(145deg,#5B405E,#1A151F)',image:'https://i.ytimg.com/vi/iB3zmnG6UMs/hqdefault.jpg'},
  {id:'make',label:'MAKE VERSION',symbol:'✥',color:'#E0A58C',bg:'linear-gradient(145deg,#994C37,#29181A)'},
  {id:'you',label:'YOU VERSION',symbol:'⚿',color:'#A9C3E0',bg:'linear-gradient(145deg,#3C618A,#101C2B)'},
- {id:'mine',label:'MINE VERSION',symbol:'❦',color:'#B6B4A5',bg:'linear-gradient(145deg,#636052,#1C1D1D)'}
+ {id:'mine',label:'MINE VERSION',symbol:'❦',color:'#B6B4A5',bg:'linear-gradient(145deg,#636052,#1C1D1D)'},
 ];
-function renderBooks(){const grid=$('booksGrid');grid.innerHTML='';books.forEach(book=>{const unlocked=state.unlocked.includes(book.id);const cover=coverOptions.find(c=>c.id===(state.cover[book.id]||'original'))||coverOptions[0];const slot=document.createElement('div');slot.className='book-slot';const stateLabel=document.createElement('div');stateLabel.className='book-state';stateLabel.textContent=unlocked?'UNLOCKED · COLLECTED':'LOCKED · NOT COLLECTED';const btn=document.createElement('button');btn.className='book-object '+(unlocked?'unlocked':'locked');btn.style.background=unlocked?cover.bg:'';btn.style.setProperty('--cover-accent',cover.color);btn.innerHTML=`<span class="cover-top">ENHYPEN · ARCHIVE</span><span class="cover-title">${book.title}</span><span class="cover-symbol">${unlocked?cover.symbol:'♙'}</span><span class="cover-bottom">${unlocked?cover.label:'SCAN TO UNLOCK'}</span>${unlocked?'':'<span class="lock-overlay">♙</span>'}`;btn.onclick=()=>unlocked?openReader(book.id):openUnlockModal(book.id);const under=document.createElement('div');under.className='book-title-under';under.textContent=book.title+' · '+book.date;slot.append(stateLabel,btn,under);grid.appendChild(slot)});$('unlockedCount').textContent=state.unlocked.length+' / '+books.length;$('noteCount').textContent=state.notes.length+state.highlights.length;}
+function renderBooks(){
+ const grid=$('booksGrid');grid.innerHTML='';let currentYear='';
+ books.forEach(book=>{
+  if(book.open){const divider=document.createElement('div');divider.className='shelf-year-divider';divider.textContent='OPEN ARCHIVE · FOUNDATION';grid.appendChild(divider)}
+  else if(book.year!==currentYear){currentYear=book.year;const divider=document.createElement('div');divider.className='shelf-year-divider';divider.textContent=book.year+' · RELEASE CHRONICLE';grid.appendChild(divider)}
+  const isOpen=!!book.open||state.unlocked.includes(book.id);
+  const selected=coverOptions.find(c=>c.id===state.cover[book.id]);
+  const cover=selected&&selected.id!=='original'?selected:{id:'original',label:'ORIGINAL',symbol:book.symbol,color:book.color,bg:'linear-gradient(145deg,'+book.color+',#111117 90%)'};
+  const slot=document.createElement('div');slot.className='book-slot';
+  const stateLabel=document.createElement('div');stateLabel.className='book-state';stateLabel.textContent=book.open?'OPEN ARCHIVE':(isOpen?'UNLOCKED · COLLECTED':'SEALED · LOCKED');
+  const btn=document.createElement('button');btn.id='book-'+book.id;btn.dataset.bookId=book.id;btn.className='book-object '+(isOpen?'unlocked':'locked')+(book.open?' open-book':'');btn.style.setProperty('--cover-accent',cover.color);
+  if(isOpen){btn.style.background=cover.image?'linear-gradient(180deg,rgba(7,7,12,.12),rgba(7,7,12,.78)),url('+cover.image+') center 28%/cover':'linear-gradient(145deg,'+cover.color+',#111117 90%)'}
+  else{btn.style.background='linear-gradient(145deg,'+book.color+',#111117 90%)'}
+  btn.innerHTML='<span class="cover-top">ENHYPEN · ARCHIVE</span><span class="cover-kind">'+(book.kind||'WORLDVIEW SUMMARY')+'</span><span class="cover-title">'+book.title+'</span><span class="cover-symbol">'+(isOpen?(cover.image?'':cover.symbol):'')+'</span><span class="cover-bottom">'+(book.open?'OPEN THE PROLOGUE':(isOpen?cover.label:'KEY CARD REQUIRED'))+'</span>'+(isOpen?'':'<span class="lock-overlay" aria-label="봉인됨"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M7.5 13V9a6.5 6.5 0 0 1 13 0v4"/><rect x="4" y="13" width="20" height="16" rx="2.5"/><circle cx="14" cy="20" r="1.4"/><path d="M14 21.5v3"/></svg><small>SEALED</small></span>');
+  btn.onclick=()=>isOpen?openReader(book.id):openUnlockModal(book.id);
+  const under=document.createElement('div');under.className='book-title-under';under.textContent=book.date;const type=document.createElement('span');type.className='book-type';type.textContent=book.kind||'OPEN ARCHIVE';under.appendChild(type);
+  slot.append(stateLabel,btn,under);grid.appendChild(slot);
+ });
+ const albums=books.filter(b=>!b.open);const unlocked=albums.filter(b=>state.unlocked.includes(b.id)).length;
+ $('unlockedCount').textContent=unlocked+' / '+albums.length;$('noteCount').textContent=state.notes.length+state.highlights.length;
+}
 
 let modalLocked=false;
 function openModal(html,lock=false){modalLocked=lock;$('modalClose').style.display=lock?'none':'';$('modalContent').innerHTML=html;$('modalBackdrop').classList.add('show');$('modalBackdrop').setAttribute('aria-hidden','false')}
@@ -318,7 +362,7 @@ function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classLis
 document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));$('menuToggle').onclick=()=>$('mainNav').classList.toggle('open');
 
 // Initial render
-renderPrologueCard();renderTimeline();renderMembers();renderBooks();updateIdentity();updateSoundButton();if(!state.name||state.name==='GUEST'){requestAnimationFrame(()=>openIdentityModal(true))}
+renderTimeline();renderMembers();renderBooks();updateIdentity();updateSoundButton();if(!state.name||state.name==='GUEST'){requestAnimationFrame(()=>openIdentityModal(true))}
 </script>
 </body>
 </html>
