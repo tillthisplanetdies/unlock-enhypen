@@ -320,7 +320,7 @@ function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classLis
 document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));$('menuToggle').onclick=()=>$('mainNav').classList.toggle('open');
 
 // Initial render
-renderPrologueCard();renderTimeline();renderMembers();renderBooks();updateIdentity();updateSoundButton();updateMusicButton();if(!state.name||state.name==='GUEST')setTimeout(()=>{if(!$('modalBackdrop').classList.contains('show'))$('identityBtn').click()},350);
+renderPrologueCard();renderTimeline();renderMembers();renderBooks();updateIdentity();updateSoundButton();if(!state.name||state.name==='GUEST')setTimeout(()=>{$('identityBtn').click()},350);updateMusicButton();if(!state.name||state.name==='GUEST')setTimeout(()=>{if(!$('modalBackdrop').classList.contains('show'))$('identityBtn').click()},350);
 </script>
 </body>
 </html>
