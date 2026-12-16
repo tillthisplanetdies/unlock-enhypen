@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 610" role="img" aria-label="A moonlit gothic archive with a crimson velvet curtain and antique crest">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#09080b"/><stop offset=".44" stop-color="#111017"/><stop offset=".72" stop-color="#1d1018"/><stop offset="1" stop-color="#08070a"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#d5d1d7" stop-opacity=".78"/><stop offset=".36" stop-color="#9da1b4" stop-opacity=".25"/><stop offset="1" stop-color="#9da1b4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="velvet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100b11"/><stop offset=".25" stop-color="#4b1425"/><stop offset=".48" stop-color="#180c16"/><stop offset=".73" stop-color="#681b2b"/><stop offset="1" stop-color="#120b12"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ddd1b8"/><stop offset=".32" stop-color="#82715e"/><stop offset=".55" stop-color="#e7dac1"/><stop offset="1" stop-color="#6c584b"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#130d13"/><stop offset="1" stop-color="#050508"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grain" width="96" height="96" patternUnits="userSpaceOnUse"><circle cx="11" cy="19" r="1" fill="#fff" opacity=".08"/><circle cx="61" cy="73" r=".8" fill="#c5a6a6" opacity=".08"/><path d="M0 48H96M48 0V96" stroke="#fff" stroke-opacity=".018"/></pattern>
+</defs>
+<rect width="1600" height="610" fill="url(#bg)"/>
+<ellipse cx="310" cy="180" rx="380" ry="250" fill="url(#moon)" opacity=".42"/>
+<g opacity=".5" stroke="#726778" stroke-width="8" fill="none">
+ <path d="M64 40V490M202 40V490M64 42H202M64 250H202M133 42V490"/>
+ <path d="M84 42Q133 -4 182 42M84 250Q133 207 182 250"/>
+ <path d="M64 42L202 250M202 42L64 250"/>
+</g>
+<circle cx="132" cy="126" r="72" fill="url(#moon)" opacity=".65"/>
+<path d="M145 65A67 67 0 1 0 198 171A58 58 0 1 1 145 65" fill="#e6e2e1" opacity=".5"/>
+<g opacity=".54" fill="#211c28">
+ <path d="M260 60H1100V540H260z"/>
+ <path d="M260 90H1100M260 185H1100M260 280H1100M260 375H1100M260 470H1100" stroke="#8d7d81" stroke-width="4" opacity=".35"/>
+ <path d="M275 36H290V540H275M1080 36H1094V540H1080" fill="#09080c"/>
+</g>
+<g opacity=".46" fill="#312531">
+ <path d="M300 75h18v70h-18zM326 62h14v83h-14zM356 90h20v55h-20zM400 60h16v85h-16zM430 77h22v68h-22zM470 50h16v95h-16zM505 82h21v63h-21zM547 64h14v81h-14zM584 76h22v69h-22zM628 52h15v93h-15zM668 78h20v67h-20zM711 60h14v85h-14zM752 84h22v61h-22zM795 57h14v88h-14zM831 77h20v68h-20zM874 60h15v85h-15zM913 80h21v65h-21zM952 55h14v90h-14zM990 78h20v67h-20z"/>
+ <path d="M292 215h20v64h-20zM329 203h15v76h-15zM365 225h20v54h-20zM407 199h15v80h-15zM448 216h22v63h-22zM491 204h14v75h-14zM531 222h20v57h-20zM571 198h16v81h-16zM610 217h22v62h-22zM654 203h15v76h-15zM695 224h21v55h-21zM737 199h15v80h-15zM777 218h20v61h-20zM818 200h15v79h-15zM859 223h22v56h-22zM904 202h15v77h-15zM946 218h20v61h-20zM986 202h15v77h-15z"/>
+ </g>
+<path d="M0 492Q280 450 570 486T1140 480V610H0Z" fill="url(#floor)"/>
+<ellipse cx="1190" cy="510" rx="400" ry="120" fill="#7d172a" opacity=".16" filter="url(#blur)"/>
+<path d="M1140 -10Q1080 130 1150 240Q1200 350 1010 610H1600V-10Z" fill="url(#velvet)"/>
+<path d="M1135 -5Q1085 120 1150 225Q1208 340 1090 610M1230 -5Q1184 120 1260 260Q1310 390 1200 610M1430 -5Q1370 120 1420 265Q1470 400 1390 610" fill="none" stroke="#8e3347" stroke-opacity=".28" stroke-width="34"/>
+<path d="M1134 0Q1085 120 1152 235Q1200 335 1030 610" fill="none" stroke="#d0a1a5" stroke-opacity=".09" stroke-width="5"/>
+<g opacity=".82">
+ <path d="M1110 0Q1170 80 1132 180Q1100 285 1184 382" fill="none" stroke="#8a344a" stroke-width="2"/>
+ <path d="M1510 0Q1450 120 1500 248Q1540 360 1470 610" fill="none" stroke="#8a344a" stroke-width="3"/>
+</g>
+<!-- Antique crest -->
+<g transform="translate(1325 292)" filter="url(#glow)">
+ <circle r="154" fill="#100a10" fill-opacity=".38" stroke="url(#metal)" stroke-width="2"/>
+ <circle r="139" fill="none" stroke="#a68b72" stroke-opacity=".65" stroke-width="1"/>
+ <circle r="108" fill="#190d15" fill-opacity=".56" stroke="#9c7c65" stroke-width="1.5"/>
+ <path d="M0 -210V-151M0 151V210M-210 0H-151M151 0H210" stroke="url(#metal)" stroke-width="3"/>
+ <path d="M0 -188L18 -20L188 0L18 20L0 188L-18 20L-188 0L-18 -20Z" fill="none" stroke="url(#metal)" stroke-width="2.8"/>
+ <path d="M0 -104L15 -16L104 0L15 16L0 104L-15 16L-104 0L-15 -16Z" fill="#1b1017" stroke="url(#metal)" stroke-width="2"/>
+ <path d="M0 -72L11 -11L72 0L11 11L0 72L-11 11L-72 0L-11 -11Z" fill="none" stroke="#d5c4a8" stroke-width="2"/>
+ <circle r="9" fill="#d9c8ac"/>
+ <path d="M0 -154Q-23 -132 0 -112Q23 -132 0 -154M0 154Q-23 132 0 112Q23 132 0 154M-154 0Q-132 -23 -112 0Q-132 23 -154 0M154 0Q132 -23 112 0Q132 23 154 0" fill="none" stroke="#c3a98b" stroke-width="2"/>
+ <path d="M-42 -140Q-8 -165 0 -188Q8 -165 42 -140M-42 140Q-8 165 0 188Q8 165 42 140" fill="none" stroke="#c3a98b" stroke-width="1.6"/>
+</g>
+<!-- Books and candles -->
+<g opacity=".8">
+ <path d="M70 525h270l-16 25H80z" fill="#151019" stroke="#67534a" stroke-width="2"/>
+ <path d="M84 496h230v25H84z" fill="#211723" stroke="#8b6b58" stroke-width="2"/>
+ <path d="M96 470h210v26H96z" fill="#4b202b" stroke="#9a6d5f" stroke-width="1.5"/>
+ <path d="M112 444h187v26H112z" fill="#17141c" stroke="#726052" stroke-width="1.5"/>
+ <path d="M124 416h160v28H124z" fill="#35202c" stroke="#8a6957" stroke-width="1.5"/>
+ <path d="M142 416v28M160 444v26M190 470v26M218 496v25" stroke="#c0a282" stroke-opacity=".35" stroke-width="1"/>
+ <path d="M60 405V335M80 405V350M100 405V328" stroke="#9a8368" stroke-width="5"/>
+ <path d="M60 324Q47 342 60 352Q73 342 60 324M80 338Q67 356 80 366Q93 356 80 338M100 316Q87 334 100 344Q113 334 100 316" fill="#f4c78e" filter="url(#glow)"/>
+</g>
+<!-- Roses -->
+<g fill="none" stroke="#302027" stroke-width="5" opacity=".9">
+ <path d="M50 610Q80 530 140 510Q176 470 180 432M1550 610Q1480 542 1512 480Q1530 434 1500 390"/>
+</g>
+<g fill="#54162a" stroke="#9b4355" stroke-width="1.5">
+ <path d="M140 512c-18-26-1-44 18-36 8-22 36-18 36 3 23-2 27 26 8 38-15 17-48 15-62-5z"/>
+ <path d="M1480 510c-14-25 1-43 20-34 8-22 37-17 36 4 22-3 26 25 7 38-16 16-50 12-63-8z"/>
+</g>
+<!-- Fine archive frame -->
+<rect x="17" y="17" width="1566" height="576" rx="28" fill="none" stroke="url(#metal)" stroke-opacity=".68" stroke-width="1.4"/>
+<rect x="26" y="26" width="1548" height="558" rx="24" fill="none" stroke="#a58c71" stroke-opacity=".15" stroke-width="1"/>
+<g stroke="url(#metal)" stroke-width="1.8" fill="none" opacity=".7">
+ <path d="M18 80Q18 18 80 18M18 80L58 38M18 55L42 55M55 18L55 40M1520 18Q1582 18 1582 80M1582 80L1542 38M1582 55L1558 55M1545 18L1545 40M18 530Q18 592 80 592M18 530L58 572M18 555L42 555M55 592L55 570M1520 592Q1582 592 1582 530M1582 530L1542 572M1582 555L1558 555M1545 592L1545 570"/>
+ <path d="M800 17l-8 11 8 11 8-11zM800 582l-8 11 8 11 8-11z" fill="#5f1729"/>
+</g>
+<rect width="1600" height="610" fill="url(#grain)" opacity=".4"/>
+<rect width="1600" height="610" fill="url(#bg)" opacity=".1"/>
+</svg>
