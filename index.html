@@ -278,6 +278,44 @@ function unlockBook(id){const book=books.find(b=>b.id===id&&!b.open);if(!book)re
 function redeemCode(rawCode){const normalized=normalizeKeyPayload(rawCode);const book=books.find(b=>!b.open&&normalizeKeyPayload(b.code)===normalized);const error=$('unlockError');if(!book){if(error)error.textContent='열쇠가 맞지 않습니다. QR 코드 또는 키 코드를 다시 확인해 주세요.';return}if(pendingUnlockId&&book.id!==pendingUnlockId){if(error)error.textContent='선택한 책과 다른 열쇠입니다. 해당 책을 선택해 주세요.';return}unlockBook(book.id)}
 $('openUnlock').onclick=()=>openUnlockModal(null);$('resetDemo').onclick=()=>{if(confirm('이 브라우저에 저장된 해금·메모·표지 설정을 모두 초기화할까요?')){stopAmbientMusic();state=freshState();persist();renderBooks();updateIdentity();updateSoundButton();openIdentityModal(true);toast('데모 데이터가 초기화되었습니다.')}};
 
+const prologueStoryPages=[
+ {label:'PROLOGUE · ARCHIVE GUIDE',title:'01. 경계에서 시작된 기록',paragraphs:['ENHYPEN의 앨범 세계는 하나의 문장으로 고정되지 않는다. 데뷔작 BORDER : DAY ONE은 경계에 선 소년들이 낯선 세계를 마주하는 출발점으로 읽을 수 있다.','이 책은 앨범 소개와 공개 콘텐츠에서 확인되는 핵심 주제를 발매 순서에 따라 살펴보는 팬메이드 안내서다.']},
+ {label:'PROLOGUE · ARCHIVE GUIDE',title:'02. 낯선 세계와 선택',paragraphs:['BORDER 시리즈를 지나 DIMENSION 시리즈에 이르면 선택과 욕망, 복잡해진 세계 안에서 자신의 길을 찾는 질문이 전면에 놓인다.','각 앨범은 서로 다른 콘셉트와 감정선을 제시한다. 이 기록은 모든 장면을 하나의 사건으로 이어 붙이기보다 반복해서 등장하는 질문을 따라간다.']},
+ {label:'PROLOGUE · ARCHIVE GUIDE',title:'03. 스스로의 목소리를 선언하다',paragraphs:['MANIFESTO : DAY 1은 타인의 기대에 맞추기보다 스스로의 생각과 방향을 말하려는 태도를 담는다.','세계가 정해 놓은 답을 그대로 따를지, 자신의 목소리로 새로운 방향을 선언할지. 앨범의 메시지는 자기 결정이라는 주제로 이어진다.']},
+ {label:'PROLOGUE · ARCHIVE GUIDE',title:'04. 피, 기억 그리고 유한한 사랑',paragraphs:['DARK BLOOD와 ORANGE BLOOD는 공식 소개에서 서사적 연결이 명시된 앨범이다. 희생과 저주, 잊힌 기억을 지나 유한한 시간 안에서 사랑을 선택하는 흐름을 살펴볼 수 있다.','MEMORABILIA는 DARK MOON 스페셜 앨범으로 별도의 협업 서사를 담는다. 모든 앨범을 같은 사건의 연속이라고 단정하지 않는 것이 이 아카이브의 원칙이다.']},
+ {label:'PROLOGUE · ARCHIVE GUIDE',title:'05. 감춰진 정체와 욕망',paragraphs:['ROMANCE : UNTOLD는 서로 다른 세계에서 온 존재들이 정체를 숨긴 채 사랑을 이어가는 새로운 ROMANCE 시리즈의 출발점으로 소개됐다.','DESIRE : UNLEASH에서는 상대도 자신과 같은 존재가 되기를 바라는 욕망과, 그 선택이 상처가 될 수 있다는 두려움이 핵심 긴장으로 제시된다.']},
+ {label:'PROLOGUE · ARCHIVE GUIDE',title:'06. 죄와 평행세계의 문',paragraphs:['THE SIN 시리즈는 VANISH와 BLISS를 거쳐 PARALLEL WORLD 스핀오프 싱글로 이어진다. PARALLEL WORLD는 함께하는 것 자체가 축복임을 깨달은 두 존재가 또 다른 세계에서 운명적 연결을 확인하는 이야기로 공식 소개됐다.','여기서부터는 각 앨범 책을 열어 세부적인 콘셉트와 팬메이드 해석을 확인할 수 있다. 공식적으로 연결이 명시되지 않은 부분은 빈칸으로 남겨둔다.']}
+];
+const archiveSummaries={
+ 'border-day-one':'데뷔 앨범은 새로운 세계와 마주한 소년들의 출발점, 낯선 경계와 첫 선택의 감각을 제시한다.',
+ 'border-carnival':'두 번째 미니 앨범은 낯선 세계에 적응하는 과정과 화려함 뒤에 남는 혼란을 카니발의 이미지로 펼친다.',
+ 'border-hakanai':'일본 데뷔 싱글 앨범으로, 기존 대표곡의 일본어 버전과 일본 발매를 위한 새로운 수록곡을 담은 언어 확장의 기록이다.',
+ 'dimension-dilemma':'첫 정규 앨범은 넓어진 세계 안에서 서로 다른 욕망과 가치가 충돌하는 딜레마, 그리고 선택의 무게를 다룬다.',
+ 'dimension-answer':'DIMENSION : DILEMMA의 리패키지 앨범으로, 앞선 시기의 질문을 다시 바라보고 자신만의 답을 찾아가는 흐름을 정리한다.',
+ 'dimension-senkou':'DIMENSION 시기의 음악을 일본어로 다시 만나는 일본 싱글 앨범으로, 익숙한 감정이 다른 언어에서 새롭게 들리는 순간을 기록한다.',
+ 'manifesto':'세 번째 미니 앨범은 타인의 기대와 정해진 규칙에 의문을 던지고 스스로의 목소리로 방향을 선언하는 태도를 중심에 둔다.',
+ 'sadame':'일본 첫 정규 앨범은 운명이라는 제목 아래 이전 활동의 일본어 버전과 새로운 곡을 모아 활동의 흐름을 되짚는다.',
+ 'you':'일본 싱글 앨범은 ‘너’를 향한 연결과 약속을 중심으로 기존 곡의 일본어 버전과 일본 오리지널 트랙을 한 권에 모은다.',
+ 'memorabilia':'DARK MOON과 함께한 스페셜 앨범으로 음악과 스토리 협업의 접점을 기록한다. 모든 정규 앨범의 사건을 잇는 연속 서사로 단정하지 않는다.',
+ 'daydream':'ROMANCE : UNTOLD의 리패키지 앨범으로, 같은 앨범 시대를 새로운 수록곡과 이미지로 다시 바라보는 기록이다.',
+ 'yoi':'일본 싱글 앨범으로, 일본 활동의 음악과 저녁·밤의 정서를 떠올리게 하는 앨범 이미지에 주목한다.',
+ 'the-sin-vanish':'THE SIN 시리즈의 첫 번째 미니 앨범으로, 사라짐과 흔적, 감춰진 진실을 둘러싼 긴장감을 제시한다.',
+ 'the-sin-bliss':'THE SIN 시리즈의 두 번째 미니 앨범으로, 금기를 깨고 도피의 순간을 행복으로 받아들이는 연인의 이야기를 중심에 둔다.',
+ 'parallel-world':'THE SIN 시리즈의 스핀오프 싱글로, 또 다른 평행세계에서 함께하는 것 자체가 축복임을 깨닫는 운명적 연결을 그린다.'
+};
+const archivePageFrames=[
+ {title:'01. 발매 기록',topic:'발매와 형식',body:'이 책은 공식 발매일과 앨범 형식을 기준으로 아카이브에 배치했다.'},
+ {title:'02. 핵심 콘셉트',topic:'앨범의 중심',body:'앨범이 공개적으로 제시한 콘셉트와 핵심 주제를 중심으로 살펴본다.'},
+ {title:'03. 감정의 결',topic:'정서와 질문',body:'앨범의 주제에서 드러나는 감정과 선택의 문제를 팬의 관점에서 다시 읽는다.'},
+ {title:'04. 음악과 이미지',topic:'표현의 방식',body:'음악과 콘셉트 이미지가 전달하는 분위기를 공식 공개 자료의 범위 안에서 정리한다.'},
+ {title:'05. 이어지는 단서',topic:'연결과 구분',body:'다른 앨범과의 관계는 공식적으로 연결이 확인되는 경우에만 연결하고, 그 외에는 별도의 기록으로 둔다.'},
+ {title:'06. 기록자의 메모',topic:'열린 해석',body:'이 책의 내용은 앨범 이해를 돕기 위한 팬메이드 편집 기록이며, 공식 설정을 대신하지 않는다.'}
+];
+function buildAlbumPages(bookId){
+ const book=books.find(b=>b.id===bookId);if(!book)return storyPages;
+ const summary=archiveSummaries[bookId]||book.sub||'앨범의 공개 콘셉트와 발매 기록을 정리한다.';
+ return archivePageFrames.map((frame,index)=>({label:book.title+' · FAN-MADE RECORD',title:frame.title,paragraphs:[book.date+' · '+book.kind+' · '+book.sub+'. '+summary,frame.body+' '+summary+' 이 페이지는 공식 소개와 공개된 콘셉트를 참고해 새롭게 작성한 편집 기록이다.']}));
+}
 const storyPages=[
  {label:'DESIRE : UNLEASH · FAN-MADE RECORD',title:'01. 같은 편이 되고 싶어서',paragraphs:[
   '가까워지고 싶은 마음이 깊어질수록, 서로 다른 존재라는 사실은 더 선명해진다. 이 기록의 출발점에는 사랑하는 상대와 같은 시간을 살아가고 싶다는 바람이 놓여 있다.',
@@ -330,7 +368,7 @@ const supportingStoryPages={
   {label:'ROMANCE : UNTOLD · FAN-MADE RECORD',title:'06. 지키고 싶은 사랑',paragraphs:['소년들은 ‘너’가 허락한다면 그 사랑을 어떤 대가를 치르더라도 지키겠다고 다짐한다. 여기서 보호는 일방적으로 결정하는 행동이 아니라, 서로의 마음이 확인될 때 비로소 성립하는 약속으로 읽힌다.','ROMANCE : UNTOLD의 마지막 페이지는 완결된 결말보다 관계의 가능성을 남긴다. 서로 다른 세계에서 온 두 사람이 앞으로 어떤 방식으로 함께할지는 여전히 열려 있다.']}
  ]
 };
-function currentStoryPages(){return activeBook==='desire'?storyPages:(supportingStoryPages[activeBook]||storyPages)}
+function currentStoryPages(){if(activeBook==='prologue')return prologueStoryPages;if(activeBook==='desire')return storyPages;if(supportingStoryPages[activeBook])return supportingStoryPages[activeBook];return buildAlbumPages(activeBook)}
 function pageStep(){return window.matchMedia('(max-width: 600px)').matches?1:2}
 let activeBook='desire', spreadIndex=0, selectedRange=null, audioCtx=null, bgmMaster=null, bgmOscillators=[];
 function openReader(bookId){activeBook=bookId;spreadIndex=0;const b=books.find(x=>x.id===bookId);$('readerBookName').textContent=b.title;$('pageSpread').classList.remove('flip-next','flip-prev');$('readerOverlay').classList.add('show');document.body.style.overflow='hidden';renderSpread();renderNotes();updateSoundButton();}
