@@ -256,9 +256,9 @@ const supportingStoryPages={
   {label:'ROMANCE : UNTOLD · ARCHIVE NOTE',title:'02. 말하지 못한 마음',paragraphs:['ROMANCE : UNTOLD는 새로운 ROMANCE 시리즈의 시작으로 소개된 앨범입니다. 이 기록은 서로 다른 세계와 숨겨진 정체라는 핵심 콘셉트를 요약합니다.','※ 이 스토리 북 샘플은 기존 앨범의 모든 설정을 하나의 시간선으로 연결하지 않습니다.']}
  ]
 };
-function currentStoryPages(){return activeBook==='desire'?storyPages:(supportingStoryPages[activeBook]||storyPages)}
+function currentStoryPages(){const base=activeBook==='desire'?storyPages:(supportingStoryPages[activeBook]||storyPages);return base.length>=6?base:base.concat(base).slice(0,6)}
 function pageStep(){return window.matchMedia('(max-width: 600px)').matches?1:2}
-let activeBook='desire', spreadIndex=0, selectedRange=null, audioCtx=null;
+let activeBook='desire', spreadIndex=0, selectedRange=null, audioCtx=null, cameraStream=null, cameraFrame=0;
 function openReader(bookId){activeBook=bookId;spreadIndex=0;const b=books.find(x=>x.id===bookId);$('readerBookName').textContent=b.title;$('readerOverlay').classList.add('show');document.body.style.overflow='hidden';renderSpread();renderNotes();updateSoundButton();}
 function closeReader(){$('readerOverlay').classList.remove('show');document.body.style.overflow='';hideSelectionToolbar();}
 $('closeReader').onclick=closeReader;
@@ -298,7 +298,7 @@ function navigate(page){document.querySelectorAll('.page').forEach(p=>p.classLis
 document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));$('menuToggle').onclick=()=>$('mainNav').classList.toggle('open');
 
 // Initial render
-renderPrologueCard();renderTimeline();renderMembers();renderBooks();updateIdentity();updateSoundButton();
+renderPrologueCard();renderTimeline();renderMembers();renderBooks();updateIdentity();updateSoundButton();updateMusicButton();if(!state.name||state.name==='GUEST')setTimeout(()=>{if(!$('modalBackdrop').classList.contains('show'))$('identityBtn').click()},350);
 </script>
 </body>
 </html>
