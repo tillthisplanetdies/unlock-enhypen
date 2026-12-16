@@ -160,16 +160,17 @@ $('storyPrev').onclick=()=>changePrologue(prologueIndex-1);$('storyNext').onclic
 let touchX=null;$('storyCard').addEventListener('touchstart',e=>touchX=e.changedTouches[0].clientX,{passive:true});$('storyCard').addEventListener('touchend',e=>{if(touchX===null)return;const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>45)changePrologue(prologueIndex+(dx<0?1:-1));touchX=null},{passive:true});
 
 const timelineData=[
- {date:'2020.11',album:'BORDER : DAY ONE',summary:'ENHYPEN의 데뷔 앨범. 연결과 경계라는 테마를 통해 새로운 세계에 들어선 소년들의 출발점을 제시합니다.',detail:'데뷔 앨범의 두 가지 콘셉트는 서로 다른 세계 사이에 놓인 소년들의 감정과 선택을 보여줍니다. 이 항목은 발매 시기와 앨범 콘셉트를 정리한 기록입니다.'},
- {date:'2021.04',album:'BORDER : CARNIVAL',summary:'낯선 세계에 적응하는 과정과 화려함 뒤의 혼란을 다루는 앨범.',detail:'전작에서 이어지는 경계의 감각을 확장하고, 새로운 환경에 놓인 소년들의 감정과 내면을 표현합니다.'},
- {date:'2021.10',album:'DIMENSION : DILEMMA',summary:'복잡해진 세계 속에서 욕망과 선택의 딜레마를 마주하는 시기.',detail:'다양한 가치와 욕망 사이에서 무엇을 선택할 것인지 질문하는 앨범입니다.'},
- {date:'2022.01',album:'DIMENSION : ANSWER',summary:'DIMENSION : DILEMMA의 리패키지 앨범. 선택 이후의 감정과 정체성에 대한 고민을 이어갑니다.',detail:'DIMENSION : DILEMMA의 리패키지 앨범으로, 기존 수록곡과 신곡을 통해 앨범의 테마를 확장한 기록입니다.'},
- {date:'2022.07',album:'MANIFESTO : DAY 1',summary:'주어진 규칙에 의문을 던지고 스스로의 방향을 선언하는 앨범.',detail:'타인의 기대보다 자신의 목소리와 선택을 중요하게 여기는 태도를 전면에 내세웁니다.'},
- {date:'2023.05',album:'DARK BLOOD',summary:'운명으로 이어진 상대를 지키려는 희생과 저주, 잊힌 기억을 중심으로 한 서사.',detail:'BELIFT LAB은 사랑하는 상대를 지키기 위한 희생과 오만으로 인한 저주, 상대를 잊게 된 소년의 이야기를 앨범의 서사로 소개합니다. 공식 소개에서 ORANGE BLOOD와의 이야기 연결이 명시됩니다.',link:'dark'},
- {date:'2023.11',album:'ORANGE BLOOD',summary:'DARK BLOOD의 서사를 이어받아 유한한 삶 속에서도 사랑을 선택하는 이야기.',detail:'DARK BLOOD와 연결되는 이야기로 소개되며, 유한한 시간 안에서 사랑을 선택하는 마음을 다룹니다.',link:'orange'},
- {date:'2024.07',album:'ROMANCE : UNTOLD',summary:'서로 다른 세계에서 온 소년들이 정체를 숨긴 채 사랑을 이어가는 새로운 시리즈의 시작.',detail:'새로운 ROMANCE 시리즈의 출발점으로 소개된 앨범입니다. 앞선 모든 앨범과 하나의 시간선으로 단정하지 않고 별도의 서사 축으로 확인합니다.',link:'romance'},
- {date:'2025.06',album:'DESIRE : UNLEASH',summary:'사랑하는 상대도 자신과 같은 뱀파이어가 되기를 바라는 욕망과, 상대를 해칠 수 있다는 두려움.',detail:'미니 6집의 핵심 서사는 사랑하는 이를 자신과 같은 존재로 만들고 싶은 욕망과 그 선택에 따르는 두려움 사이의 갈등입니다. 이 프로토타입의 대표 스토리 북입니다.',link:'desire'}
+ {date:'2020.11.30',album:'BORDER : DAY ONE',summary:'데뷔 앨범. 경계에 선 소년들의 첫 선택과 새로운 세계로의 진입을 담은 출발점.',detail:'ENHYPEN의 첫 번째 미니 앨범. 두 가지 콘셉트를 통해 새로운 세계 앞에 선 소년들의 감정과 시작을 보여줍니다.',link:'dayone'},
+ {date:'2021.04.26',album:'BORDER : CARNIVAL',summary:'낯선 세계에 들어선 뒤 마주한 화려함과 혼란, 적응의 감정.',detail:'두 번째 미니 앨범. 새로운 환경에 놓인 소년들의 감정과 그 안에서 느끼는 낯섦을 콘셉트로 풀어냅니다.',link:'carnival'},
+ {date:'2021.10.12',album:'DIMENSION : DILEMMA',summary:'복잡해진 세계 속에서 욕망과 선택의 갈림길을 마주하는 시기.',detail:'첫 정규 앨범. 다양한 가치와 욕망 사이에서 무엇을 선택할지 고민하는 청춘의 감각을 담았습니다.',link:'dilemma'},
+ {date:'2022.01.10',album:'DIMENSION : ANSWER',summary:'DIMENSION : DILEMMA의 리패키지. 선택 이후의 태도와 답을 향한 움직임.',detail:'첫 정규 리패키지 앨범으로 기존 이야기의 테마를 확장합니다.',link:'answer'},
+ {date:'2022.07.04',album:'MANIFESTO : DAY 1',summary:'주어진 규칙에 의문을 던지고 스스로의 방향을 선언하는 앨범.',detail:'세 번째 미니 앨범. 타인의 기대보다 자신의 목소리와 선택을 중요하게 여기는 태도를 전면에 내세웁니다.',link:'manifesto'},
+ {date:'2023.05.22',album:'DARK BLOOD',summary:'운명으로 이어진 상대를 지키려는 마음과 희생, 잊힌 기억을 중심으로 한 서사.',detail:'네 번째 미니 앨범. 공식 앨범 소개에서 사랑하는 상대를 지키기 위한 희생과 저주, 잊힌 기억을 중심으로 소개합니다.',link:'dark'},
+ {date:'2023.11.17',album:'ORANGE BLOOD',summary:'DARK BLOOD와 연결되는 이야기. 유한한 시간 안에서 사랑을 선택하는 마음.',detail:'다섯 번째 미니 앨범. DARK BLOOD와 연결되는 이야기로 소개되며, 유한한 삶 속에서 사랑을 선택하는 마음을 다룹니다.',link:'orange'},
+ {date:'2024.07.12',album:'ROMANCE : UNTOLD',summary:'서로 다른 세계에서 온 소년들이 정체를 숨긴 채 사랑을 이어가는 새로운 시리즈.',detail:'두 번째 정규 앨범. 서로 다른 세계와 숨겨진 정체라는 콘셉트를 중심으로 새로운 ROMANCE 시리즈를 엽니다.',link:'romance'},
+ {date:'2025.06.05',album:'DESIRE : UNLEASH',summary:'사랑하는 상대도 자신과 같은 존재가 되기를 바라는 욕망과 그 선택을 둘러싼 두려움.',detail:'여섯 번째 미니 앨범. 사랑과 욕망이 충돌하는 지점을 중심으로 구성한 팬메이드 해석 기록입니다.',link:'desire'}
 ];
+function renderTimeline()
 function renderTimeline(){const root=$('timelineList');root.innerHTML='';timelineData.forEach((item,i)=>{const wrap=document.createElement('article');wrap.className='timeline-item';wrap.innerHTML=`<button class="timeline-button" aria-expanded="false"><span class="timeline-date">${item.date} · RELEASE</span><span><span class="timeline-album">${item.album}</span><span class="timeline-desc">${item.summary}</span></span><span class="timeline-chevron">＋</span></button><div class="timeline-detail">${item.detail}${item.link?`<br><span class="tag">관련 스토리 북 확인 가능 · ${item.album}</span>`:''}<br><button class="btn" type="button">${item.link?'내 책장에서 관련 스토리 확인':'앨범 기록 더 살펴보기'}</button></div>`;const button=wrap.querySelector('.timeline-button');button.onclick=()=>{const open=wrap.classList.toggle('open');button.setAttribute('aria-expanded',String(open));wrap.querySelector('.timeline-chevron').textContent=open?'−':'＋'};wrap.querySelector('.timeline-detail .btn').onclick=()=>{navigate('library');if(item.link){const book=books.find(b=>b.id===item.link);if(book&&!state.unlocked.includes(book.id)){openUnlockModal(book.id)}else if(book){openReader(book.id)}}else toast('이 앨범의 상세 자료는 공개 영역에서 확인할 수 있습니다.')};root.appendChild(wrap)})}
 
 const members=[
@@ -185,11 +186,17 @@ function renderMembers(){const grid=$('characterGrid');grid.innerHTML='';members
 function openCharacterModal(m,i){openModal(`<div class="modal-kicker">CHARACTER FILE · NO. 0${i+1}</div><h2 id="modalTitle">${m.name} <span class="muted" style="font-size:14px">${m.en}</span></h2><div class="character-detail"><b>${m.tag}</b><p>${m.desc}</p><p>${m.detail}</p></div><p class="tiny">본 카드는 공개형 아카이브 UI 시연을 위한 콘셉트 카드입니다. 공식 프로필 및 공식 세계관 설정과 구분해 사용해 주세요.</p><div class="modal-actions"><button class="btn primary" onclick="closeModal()">확인</button></div>`)}
 
 const books=[
+ {id:'dayone',title:'BORDER : DAY ONE',sub:'THE FIRST BORDER',symbol:'✧',date:'2020',code:'BORDER-DAYONE',color:'#34465B',free:true},
+ {id:'carnival',title:'BORDER : CARNIVAL',sub:'THE NEW WORLD',symbol:'☾',date:'2021',code:'BORDER-CARNIVAL',color:'#59404D'},
+ {id:'dilemma',title:'DIMENSION : DILEMMA',sub:'THE CROSSROADS',symbol:'✦',date:'2021',code:'DIMENSION-DILEMMA',color:'#4A3B57'},
+ {id:'answer',title:'DIMENSION : ANSWER',sub:'THE RESPONSE',symbol:'❦',date:'2022',code:'DIMENSION-ANSWER',color:'#66503C'},
+ {id:'manifesto',title:'MANIFESTO : DAY 1',sub:'THE DECLARATION',symbol:'♜',date:'2022',code:'MANIFESTO-DAY1',color:'#3C4B43'},
  {id:'dark',title:'DARK BLOOD',sub:'THE FATED BOND',symbol:'☾',date:'2023',code:'DARK-BLOOD',color:'#68252D'},
  {id:'orange',title:'ORANGE BLOOD',sub:'A FINITE LOVE',symbol:'✦',date:'2023',code:'ORANGE-BLOOD',color:'#8A4A35'},
  {id:'romance',title:'ROMANCE : UNTOLD',sub:'HIDDEN IDENTITIES',symbol:'❦',date:'2024',code:'ROMANCE-UNTOLD',color:'#354E68'},
  {id:'desire',title:'DESIRE : UNLEASH',sub:'THE DESIRE',symbol:'✧',date:'2025',code:'DESIRE-UNLOCK',color:'#74252C'}
 ];
+const coverOptions
 const coverOptions=[
  {id:'original',label:'ORIGINAL',symbol:'✧',color:'#74252C',bg:'linear-gradient(145deg,#8E3037,#25151C)'},
  {id:'jungwon',label:'JUNGWON',symbol:'✧',color:'#B7A4C9',bg:'linear-gradient(145deg,#5B4B70,#181520)'},
@@ -203,7 +210,7 @@ const coverOptions=[
  {id:'you',label:'YOU VERSION',symbol:'⚿',color:'#A9C3E0',bg:'linear-gradient(145deg,#3C618A,#101C2B)'},
  {id:'mine',label:'MINE VERSION',symbol:'❦',color:'#B6B4A5',bg:'linear-gradient(145deg,#636052,#1C1D1D)'}
 ];
-function renderBooks(){const grid=$('booksGrid');grid.innerHTML='';books.forEach(book=>{const unlocked=state.unlocked.includes(book.id);const cover=coverOptions.find(c=>c.id===(state.cover[book.id]||'original'))||coverOptions[0];const slot=document.createElement('div');slot.className='book-slot';const stateLabel=document.createElement('div');stateLabel.className='book-state';stateLabel.textContent=unlocked?'UNLOCKED · COLLECTED':'LOCKED · NOT COLLECTED';const btn=document.createElement('button');btn.className='book-object '+(unlocked?'unlocked':'locked');btn.style.background=unlocked?cover.bg:'';btn.style.setProperty('--cover-accent',cover.color);btn.innerHTML=`<span class="cover-top">ENHYPEN · ARCHIVE</span><span class="cover-title">${book.title}</span><span class="cover-symbol">${unlocked?cover.symbol:'♙'}</span><span class="cover-bottom">${unlocked?cover.label:'SCAN TO UNLOCK'}</span>${unlocked?'':'<span class="lock-overlay">♙</span>'}`;btn.onclick=()=>unlocked?openReader(book.id):openUnlockModal(book.id);const under=document.createElement('div');under.className='book-title-under';under.textContent=book.title+' · '+book.date;slot.append(stateLabel,btn,under);grid.appendChild(slot)});$('unlockedCount').textContent=state.unlocked.length+' / '+books.length;$('noteCount').textContent=state.notes.length+state.highlights.length;}
+function renderBooks(){const grid=$('booksGrid');grid.innerHTML='';books.forEach(book=>{const unlocked=state.unlocked.includes(book.id);const cover=coverOptions.find(c=>c.id===(state.cover[book.id]||'original'))||coverOptions[0];const slot=document.createElement('div');slot.className='book-slot';const stateLabel=document.createElement('div');stateLabel.className='book-state';stateLabel.textContent=unlocked?'UNLOCKED · COLLECTED':'LOCKED · NOT COLLECTED';const btn=document.createElement('button');btn.className='book-object '+(unlocked?'unlocked':'locked');btn.style.background=unlocked?cover.bg:`linear-gradient(145deg,${book.color},#10131B)`;btn.style.setProperty('--cover-accent',cover.color);btn.innerHTML=`<span class="book-spine-mark"></span><span class="cover-top">ENHYPEN · ARCHIVE</span><span class="cover-title">${book.title}</span><span class="cover-symbol">${unlocked?cover.symbol:'♙'}</span><span class="cover-bottom">${unlocked?cover.label:'SCAN TO UNLOCK'}</span>${unlocked?'':'<span class="lock-overlay">♙</span>'}`;btn.onclick=()=>unlocked?openReader(book.id):openUnlockModal(book.id);const under=document.createElement('div');under.className='book-title-under';under.textContent=book.title+' · '+book.date;slot.append(stateLabel,btn,under);grid.appendChild(slot)});$('unlockedCount').textContent=state.unlocked.length+' / '+books.length;$('noteCount').textContent=state.notes.length+state.highlights.length;}
 
 function openModal(html){$('modalContent').innerHTML=html;$('modalBackdrop').classList.add('show');$('modalBackdrop').setAttribute('aria-hidden','false')}
 function closeModal(){$('modalBackdrop').classList.remove('show');$('modalBackdrop').setAttribute('aria-hidden','true')}
